@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/user-guide/tapw-soc-input.md
+---
+
 # TAPW + SOC Input Parameters
 
 > **Experimental interface.** TAPW with SOC is not yet covered by a public

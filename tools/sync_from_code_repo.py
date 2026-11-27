@@ -10,7 +10,8 @@ Usage:
     uv run python tools/sync_from_code_repo.py            # apply
     uv run python tools/sync_from_code_repo.py --check    # report only, exit 1 on drift
 
-Mirrored automatically (verbatim copies of tracked files):
+Mirrored automatically (verbatim copies of tracked files; the Markdown pages
+get a YAML front matter block in front, see mirrored_bytes):
     docs/development/**.md (except README.md)  -> development/
     docs/user-guide/*.md                        -> user-guide/   (input-keys.md is
                                                    generated upstream: copied, not edited)
@@ -66,6 +67,25 @@ MANAGED = {
 }
 
 
+# Pages mirrored from docs/ are edited upstream: their front matter gives
+# MyST-MD the edit link of the upstream file. input-keys.md is generated
+# upstream by a script, so it has no edit link.
+UPSTREAM_EDIT = "https://github.com/gjung-group/grabnes/edit/main/"
+NO_EDIT = {"docs/user-guide/input-keys.md"}
+
+
+def mirrored_bytes(dst: Path, blob) -> bytes:
+    """The content written for a mirrored file: the upstream bytes, with a
+    front matter block in front of the Markdown pages."""
+    data = blob.data_stream.read()
+    if dst.suffix != ".md" or not blob.path.startswith("docs/"):
+        return data
+    if data.startswith(b"---\n"):
+        raise SystemExit(f"{blob.path} has its own front matter: merge edit_url into it by hand")
+    edit = "null" if blob.path in NO_EDIT else UPSTREAM_EDIT + blob.path
+    return f"---\nedit_url: {edit}\n---\n\n".encode() + data
+
+
 def plan(repo: Repo) -> dict[Path, object]:
     """Map every destination file to the upstream blob that provides it."""
     blobs = {b.path: b for b in repo.head.commit.tree.traverse() if b.type == "blob"}
@@ -105,7 +125,7 @@ def main() -> int:
         tree = repo.head.commit.tree
 
         files = plan(repo)
-        changed = [d for d, b in sorted(files.items()) if not d.exists() or d.read_bytes() != b.data_stream.read()]
+        changed = [d for d, b in sorted(files.items()) if not d.exists() or d.read_bytes() != mirrored_bytes(d, b)]
         removed = sorted(
             f
             for d, keep in MANAGED.items()
@@ -144,7 +164,7 @@ def main() -> int:
 
         for dst in changed:
             dst.parent.mkdir(parents=True, exist_ok=True)
-            dst.write_bytes(files[dst].data_stream.read())
+            dst.write_bytes(mirrored_bytes(dst, files[dst]))
         for f in removed:
             f.unlink()
         for d in MANAGED:  # drop emptied directories

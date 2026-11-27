@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-ham-hamhopping)=
 # `HamHopping`
 
@@ -8,9 +12,9 @@
 subroutine HamHopping()
 ```
 
-:Module: {ref}`ham <api-ham>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/ham.F90, line 5373`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5373)
+- **Module:** {ref}`ham <api-ham>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/ham.F90, line 5373`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5373)
 
 Assemble hopping integrals (intra/inter-layer) into hopp(:,:).
 
@@ -20,20 +24,16 @@ Computes hopping amplitudes using selected bilayer/single-layer models, includin
 Works with parameters set in HamInit and structures from neigh/atoms.
 ```
 
-```{rubric} Side effects
-```
+**Side effects**
 
 - Updates hopp(:,:) in place
 - May access/transform geometry data
 - Applies magnetic field phase factors if enabled
 
-```{rubric} Input keys read (183)
-```
+## Input keys read (183)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -323,8 +323,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -350,8 +348,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -379,8 +375,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -392,8 +386,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -409,8 +401,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -422,8 +412,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -447,8 +435,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -484,8 +470,6 @@ Works with parameters set in HamInit and structures from neigh/atoms.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -493,17 +477,14 @@ Works with parameters set in HamInit and structures from neigh/atoms.
   - Here (tBG bond terms): amplitude of the off-diagonal term on graphene bonds \[eV\].
 ```
 
-```{rubric} See also
-```
+## See also
 
 {ref}`HamInit <api-ham-haminit>`
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`AtomsSetFrac <api-atoms-atomssetfrac>`, [ComputePzNormals](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4295) ({ref}`ham <api-ham>`), [cross](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L13566) ({ref}`ham <api-ham>`), [distanceDependentC](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4062) ({ref}`ham <api-ham>`), [fitFunSrivani](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4041) ({ref}`ham <api-ham>`), {ref}`GaussPotDefinedPositions <api-gauss-gausspotdefinedpositions>`, [GetUnit](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L606) ({ref}`file <api-file>`), {ref}`HaldaneEnabledForLayer <api-ham-haldaneenabledforlayer>`, [HamCheckFinite](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4432) ({ref}`ham <api-ham>`), [HamCheckHermiticity](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4491) ({ref}`ham <api-ham>`), [HamHaldaneChirality](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L13063) ({ref}`ham <api-ham>`), [HamHopMoireFourier](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5009) ({ref}`ham <api-ham>`), [HamHopValleyZeeman](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5061) ({ref}`ham <api-ham>`), {ref}`HamInputEnergyEV <api-ham-haminputenergyev>`, [HamInputHBN](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L13105) ({ref}`ham <api-ham>`), [HamMinImageXY](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L176) ({ref}`ham <api-ham>`), {ref}`HamPeierlsPeriodicGauge <api-ham-hampeierlsperiodicgauge>`, [HamPrintNormalStats](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4357) ({ref}`ham <api-ham>`), [HamRigidBondXY](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L153) ({ref}`ham <api-ham>`), [HamSOCBondTables](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L12929) ({ref}`ham <api-ham>`), [HamStrainReferenceDistance](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L201) ({ref}`ham <api-ham>`), [HamUpdateNormals](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4578) ({ref}`ham <api-ham>`), {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), [interlayerBLAA](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5328) ({ref}`ham <api-ham>`), [interlayerBLAB](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5261) ({ref}`ham <api-ham>`), [interlayerBLBA](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5294) ({ref}`ham <api-ham>`), [interlayerTwoCenter](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4094) ({ref}`ham <api-ham>`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, [MoireBondDeltaMidpoint](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4822) ({ref}`ham <api-ham>`), {ref}`num2str <api-mio-interface-num2str>`, [offdiago](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4752) ({ref}`ham <api-ham>`), [offdiago2](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4783) ({ref}`ham <api-ham>`), [offdiagoGBN](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5103) ({ref}`ham <api-ham>`), [offdiagotBG](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5133) ({ref}`ham <api-ham>`), {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`), {ref}`MIO_Warning <api-sys-syswarning>` (= `SysWarning`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

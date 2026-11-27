@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-ham-hamonsite)=
 # `HamOnSite`
 
@@ -8,9 +12,9 @@
 subroutine HamOnSite()
 ```
 
-:Module: {ref}`ham <api-ham>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/ham.F90, line 756`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L756)
+- **Module:** {ref}`ham <api-ham>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/ham.F90, line 756`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L756)
 
 Compute and add on-site energy terms to H0.
 
@@ -20,20 +24,16 @@ Controls the on-site contributions to the Hamiltonian. Values are added to H0 (n
 Always update H0 additively; do not reinitialize.
 ```
 
-```{rubric} Side effects
-```
+**Side effects**
 
 - Updates H0(:) in place
 - May switch between fractional and cartesian coordinates temporarily
 - Applies optional Gaussian/interface potentials
 
-```{rubric} Input keys read (201)
-```
+## Input keys read (201)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -215,8 +215,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -236,8 +234,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -253,8 +249,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -268,8 +262,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -281,8 +273,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -296,8 +286,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -309,8 +297,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -334,8 +320,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -347,8 +331,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -360,8 +342,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -379,8 +359,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -558,8 +536,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -573,8 +549,6 @@ Always update H0 additively; do not reinitialize.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -584,17 +558,14 @@ Always update H0 additively; do not reinitialize.
   - With TypeOfBL BLKaxiras: the G/hBN interlayer model (Eq. 4) with the hBN 8-shell intralayer set and its B / N on-site energies; needs a stack flag (e.g. Stack.TwoLayers).
 ```
 
-```{rubric} See also
-```
+## See also
 
 {ref}`HamInit <api-ham-haminit>`
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`AtomsSetFrac <api-atoms-atomssetfrac>`, [diago](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4696) ({ref}`ham <api-ham>`), [diagoGBN](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4724) ({ref}`ham <api-ham>`), [diagoH0FromAABB](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4621) ({ref}`ham <api-ham>`), [diagoHzFromAABB](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4660) ({ref}`ham <api-ham>`), [diagotBG](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5164) ({ref}`ham <api-ham>`), [distanceDependentC](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4062) ({ref}`ham <api-ham>`), [fitFunSrivani](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4041) ({ref}`ham <api-ham>`), {ref}`GaussPot <api-gauss-gausspot>`, {ref}`HamInputEnergyEV <api-ham-haminputenergyev>`, [HamMeasureLayerTwist](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4124) ({ref}`ham <api-ham>`), [HamOnSiteMoireFourier](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4978) ({ref}`ham <api-ham>`), [harmonicApprox](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L5193) ({ref}`ham <api-ham>`), {ref}`MIO_InputBlock <api-input-interface-inputblock>` (= `InputBlock`), {ref}`MIO_InputFindBlock <api-input-interface-inputfindblock>` (= `InputFindBlock`), {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_InputSearchLabel <api-input-inputsearchlabel>` (= `InputSearchLabel`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`num2str <api-mio-interface-num2str>`, [randomInRange](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L4023) ({ref}`ham <api-ham>`), {ref}`RandSeedFromInput <api-random-randseedfrominput>`, {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`), {ref}`MIO_Warning <api-sys-syswarning>` (= `SysWarning`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`, {ref}`HamInit <api-ham-haminit>`

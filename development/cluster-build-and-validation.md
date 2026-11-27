@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/cluster-build-and-validation.md
+---
+
 # Linux cluster build and numerical validation
 
 This page records how the canonical solver (`lanczosKuboCode/`) was built and

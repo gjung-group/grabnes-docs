@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-neigh-fastnnnotsquarebulksmall)=
 # `fastNNnotsquareBulkSmall`
 
@@ -8,12 +12,11 @@
 subroutine fastNNnotsquareBulkSmall(natoms, x, y, z, cutoff2, cutoff2bis, A1, A2, A3)
 ```
 
-:Module: {ref}`neigh <api-neigh>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/neigh.F90, line 1942`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1942)
+- **Module:** {ref}`neigh <api-neigh>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/neigh.F90, line 1942`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1942)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `natoms` : `integer, intent(in)`
 : —
@@ -42,12 +45,10 @@ subroutine fastNNnotsquareBulkSmall(natoms, x, y, z, cutoff2, cutoff2bis, A1, A2
 `A3` : `real(dp), intent(in)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, [NeighFinishSearch](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L319) ({ref}`neigh <api-neigh>`), [NeighReadDataFiles](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L446) ({ref}`neigh <api-neigh>`), [NeighSearchLayered](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L117) ({ref}`neigh <api-neigh>`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`HamInit <api-ham-haminit>`

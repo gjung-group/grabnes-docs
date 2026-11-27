@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-parallel)=
 # `parallel`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/parallel.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/parallel.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`mio <api-mio>`
-:Used by: {ref}`atoms <api-atoms>`, {ref}`gauss <api-gauss>`, {ref}`grabnes <api-grabnes>`, {ref}`ham <api-ham>`, {ref}`kubo <api-kubo>`, {ref}`neigh <api-neigh>`, {ref}`random <api-random>`
-:Public interface: 1 procedure, 7 variables
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/parallel.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/parallel.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`mio <api-mio>`
+- **Used by:** {ref}`atoms <api-atoms>`, {ref}`gauss <api-gauss>`, {ref}`grabnes <api-grabnes>`, {ref}`ham <api-ham>`, {ref}`kubo <api-kubo>`, {ref}`neigh <api-neigh>`, {ref}`random <api-random>`
+- **Public interface:** 1 procedure, 7 variables
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -27,8 +29,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -62,10 +62,4 @@
   - `integer, save`
   - —
   - —
-```
-
-```{toctree}
-:hidden:
-
-parallel/paralleldiv
 ```

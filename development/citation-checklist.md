@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/citation-checklist.md
+---
+
 # Citation metadata
 
 `CITATION.cff` at the top level is the citation record of GRABNES. It follows

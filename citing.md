@@ -96,4 +96,4 @@ Some files were written by other authors and keep their own notices (GNU GPL,
 GNU LGPL, two-clause BSD); they are listed in
 [`THIRD_PARTY_LICENSES.md`](https://github.com/gjung-group/grabnes/blob/main/THIRD_PARTY_LICENSES.md). The reasoning behind
 the choice of license is recorded in
-{doc}`development/licensing-audit`.
+[](development/licensing-audit.md).

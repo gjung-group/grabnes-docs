@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/user-guide/stacking-displacements.md
+---
+
 # Stacking displacements (moiré terms of relaxed structures)
 
 Some moiré terms change with the local stacking between two layers: the graphene/hBN terms (`GBN.OffDiag`, the

@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-diag-diagdos)=
 # `DiagDOS`
 
@@ -8,17 +12,14 @@
 subroutine DiagDOS()
 ```
 
-:Module: {ref}`diag <api-diag>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/diag.F90, line 178`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L178)
+- **Module:** {ref}`diag <api-diag>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/diag.F90, line 178`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L178)
 
-```{rubric} Input keys read (5)
-```
+## Input keys read (5)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -34,12 +35,10 @@ subroutine DiagDOS()
   - Upper end of the energy grid of the diagonalisation DOS \[eV\].
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 [DiagCheckThreads](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L584) ({ref}`diag <api-diag>`), [DiagHam](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L5128) ({ref}`diag <api-diag>`), [GetUnit](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L606) ({ref}`file <api-file>`), {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`)
 
-```{rubric} Called by
-```
+## Called by
 
 [CalcDiag](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L678) ({ref}`calc <api-calc>`)

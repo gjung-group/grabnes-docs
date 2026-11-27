@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-magf)=
 # `magf`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/magf.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/magf.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`
-:Used by: {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`
-:Public interface: 4 procedures, 11 variables
-:Input keys: 16 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/magf.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/magf.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`
+- **Public interface:** 4 procedures, 11 variables
+- **Input keys:** 16 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -37,8 +39,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -88,13 +88,4 @@
   - `integer, save`
   - `1`
   - —
-```
-
-```{toctree}
-:hidden:
-
-magf/haldphaseinit
-magf/haldphasevalue
-magf/magfinit
-magf/magfvalue
 ```

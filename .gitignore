@@ -1,6 +1,5 @@
-# Sphinx build output
+# MyST-MD build output
 /_build/
-public/
 
 # Python
 __pycache__/

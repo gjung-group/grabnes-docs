@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/coding-conventions.md
+---
+
 # Coding conventions of the solver
 
 These are the conventions of the original GRABNES sources (`kubo.F90`,

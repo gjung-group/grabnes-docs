@@ -16,18 +16,18 @@ GRABNES (**GRA**phene/**B**N **E**lectronic **S**tructure) is a Fortran tight-bi
 ## 2. Commands
 
 ```bash
-uv sync                                                   # create .venv from pyproject/uv.lock
-uv run sphinx-build -b html . _build                      # local preview: open _build/index.html
-uv run sphinx-build -b html -W --keep-going . _build      # what CI runs; must give zero warnings
+uv sync                                                   # create .venv from pyproject/uv.lock (MyST-MD needs Node.js >= 22)
+uv run myst start                                         # live preview at http://localhost:3000/
+uv run myst build --html --strict                         # what CI runs (static site in _build/html); must give zero warnings
 uv run python tools/sync_from_code_repo.py [--check]      # sync mirrored files with upstream main
 uv run python tools/gen_api_reference.py [--src PATH] [--out PATH]   # regenerate reference/units.md + reference/api/ (sync runs it)
 ```
 
 **Sync with the code repo.** The source of truth is `main` of `github.com/gjung-group/grabnes` (never a fork or the local `../grabnes`): `sync_from_code_repo.py` shallow-clones it with GitPython and mirrors `docs/development`, `docs/user-guide`, example inputs (→ `assets/downloads/examples/`), reference figures (→ `assets/images/examples/`) and regenerates the API reference (`reference/units.md`, `reference/api/`). `--check` only reports drift (exit 1). Hand-written pages derived from upstream (`development/index.md`, `theory/tapw-procedure.md`, `examples/*.md`, `user-guide/yaml-json-input.md`, and `installation.md`/`status.md`/`citing.md` from the upstream `README.md`, `lanczosKuboCode/README.md` and `CITATION.cff`) are tracked by upstream object hashes in `tools/sync-state.json`; the script prints `MANUAL` when their source changed — update them by hand, verbatim, then re-run to record the new baseline. The sync is run by hand (there is no automatic sync workflow). Last synced: `1e390c6`.
 
-There are no tests or linters; "passes" means the `-W` Sphinx build succeeds.
+There are no tests or linters; "passes" means `uv run myst build --html --strict` succeeds (the "Removing matplotlib string from outputs" notices are informational and do not fail it) and `uv run python tools/notebook_pages.py --check` reports no difference.
 
-CI (`.github/workflows/docs.yml`): push to `main` → `uv sync` → `uv run sphinx-build -b html -W --keep-going . public` → `upload-pages-artifact` → GitHub Pages (Settings → Pages → "GitHub Actions"). Also builds on PRs; deploys only from `main` (push or `workflow_dispatch`). Live site: <https://gjung-group.github.io/grabnes-docs/>.
+CI (`.github/workflows/docs.yml`): push to `main` → setup-node (24) → `uv sync` → `notebook_pages.py --check` → `BASE_URL=/grabnes-docs uv run myst build --html --strict --ci` → `upload-pages-artifact` (`_build/html`) → GitHub Pages (Settings → Pages → "GitHub Actions"). Also builds on PRs; deploys only from `main` (push or `workflow_dispatch`). Live site: <https://gjung-group.github.io/grabnes-docs/>.
 
 ## 3. Current contents of this repo
 
@@ -58,12 +58,12 @@ Known external links: Colab notebook `https://colab.research.google.com/drive/12
 
 ## 4. Target website (agreed design decisions)
 
-- **Stack: modernized Sphinx** — MyST-Markdown sources (`myst-parser`), `nbsphinx` with execution off for the tutorial notebooks (its standard Jupyter-style cell rendering, unmodified; pandoc comes from `pypandoc-binary`, IPython provides the `ipython3` lexer), `sphinx-design`, `sphinxcontrib-bibtex` if references grow, **Furo** theme (as set in `conf.py`/`pyproject.toml`), MathJax for equations. Build via `sphinx-build`; deploy with GitHub Actions to GitHub Pages. `conf.py` also defines custom `{task}` and `{todo}` admonition directives (styled in `assets/static/grabnes.css`).
-- **Notebooks → tutorial pages**: the notebooks are shown verbatim (not converted to prose), outputs included. The original `.ipynb` files live unchanged in `tutorials/notebooks/` (downloads, not rendered). Every tutorial page `tutorials/<page>.ipynb` is a contiguous run of cells of one original notebook, copied byte for byte by `tools/notebook_pages.py` (split defined in its `PAGES`; `--check` runs in CI) and rendered by nbsphinx with the saved outputs. Never hand-edit or paraphrase these pages, and do not restyle the cells: use nbsphinx's own styling. `conf.py` adds only the page title, the source/Colab/Download toolbar and two render-time link fixes (the `PyToGrabnes.py` target; math in a link text written as its Unicode symbol, which pandoc cannot nest).
-- **Layout**: the **repository root is the Sphinx source directory** — no `docs/` folder, no symlinks; every section is a real top-level folder:
+- **Stack: MyST-MD (Jupyter Book 2)** — the `mystmd` package (installed with uv; runs on Node.js), configured in `myst.yml` (project, table of contents, `book-theme` options). MyST Markdown pages and Jupyter notebooks (rendered natively, never executed: `jupyter: false`), KaTeX math, the `book-theme` look as it ships (no custom CSS/JS/templates). Build via `myst build --html`; deploy with GitHub Actions to GitHub Pages. Moved from Sphinx/Furo in November 2026; page URLs have no `.html` suffix.
+- **Notebooks → tutorial pages**: the notebooks are shown verbatim (not converted to prose), outputs included. The original `.ipynb` files live unchanged in `tutorials/notebooks/` (downloads, not rendered). Every tutorial page `tutorials/<page>.ipynb` is a contiguous run of cells of one original notebook, copied by `tools/notebook_pages.py` (split defined in its `PAGES`; `--check` runs in CI) and rendered by MyST-MD with the saved outputs. The tool adds only a first front-matter cell (title, subtitle naming the notebook and its cells, `downloads` with the original `.ipynb` and the Colab link, `edit_url: null`) and two render fixes in the Markdown cells that change no text or formula (`fix_markdown`: the `PyToGrabnes.py` link target, and a blank line around a display `$$` block written directly under/above a text line, which MyST-MD otherwise mis-parses). Never hand-edit or paraphrase these pages, and do not restyle the cells.
+- **Layout**: the **repository root is the MyST project directory** — no `docs/` folder, no symlinks; every section is a real top-level folder:
 
 ```
-conf.py                    # project config (furo theme, myst, math, links)
+myst.yml                   # MyST-MD config: project, toc (API part generated), book-theme options
 index.md                   # landing page: what GRABNES is + feature gallery
 installation.md            # requirements, build, run, tests (quoted from the code repo README) + Colab
 status.md                  # capabilities, support levels, known limitations (quoted from the README)
@@ -73,7 +73,7 @@ assets/                    # ALL binary/support files (single source of truth)
 ├── images/                # PNGs from grabnes/.../figures/ + examples/*/reference/
 ├── downloads/             # sample inputs, scripts, example folders
 │   └── examples/          # per-example inputs/scripts mirrored from the code repo
-└── static/                # css/js/logo (served under _static/ by Sphinx)
+└── static/                # logo and favicon
 theory/                    # models.md, moire-cells.md, observables.md, tapw-procedure.md
 examples/                  # index + getting-started (01–04), moire (05–09), arpes (10–11, spectral functions)
 user-guide/                # input-file, input-keys (generated table), tapw-soc-input
@@ -91,17 +91,17 @@ tools/gen_api_reference.py # regenerates reference/units.md + reference/api/ (Fo
 .github/workflows/docs.yml # build + deploy to GitHub Pages
 ```
 
-  Non-content markdown (`README.md`, `CLAUDE.md`), the old `grabnes/` tree and everything under `assets/downloads/` (its `README.md` files are data, not pages) are excluded in `conf.py`'s `exclude_patterns`.
+  Non-content markdown (`README.md`, `CLAUDE.md`), the old `grabnes/` tree and everything under `assets/downloads/` (its `README.md` files are data, not pages) are excluded in `myst.yml` (`project.exclude`). The navigation is `project.toc` in `myst.yml`: hand-edit it for new pages (no title-only groups: the theme carries their label into the previous/next links of every later page), except the block between the `BEGIN/END generated` markers, which `gen_api_reference.py` rewrites.
 
-- Markdown pages cross-link with `{doc}` roles; images are referenced as `assets/images/...` (root pages) or `../assets/images/...` (section pages); downloads as `assets/downloads/...`.
-- Site tone: scientific documentation. Each tutorial page has a toolbar (added in `conf.py`) with "Open in Colab" and "Download .ipynb" links to its original notebook.
-- "Edit this page" (Furo's button, `_edit_link` in `conf.py`): hand-written pages edit in this repo; pages mirrored from the code repo (`development/*`, `user-guide/*` except the index pages and `yaml-json-input.md`) edit their upstream file in `gjung-group/grabnes`; generated pages (`reference/units.md`, `reference/api/`, `user-guide/input-keys.md`) and the tutorial notebook pages have no edit button.
+- Markdown pages cross-link with relative Markdown links (`[](../status.md)`, empty text = the target's title; `.ipynb` for tutorial pages) or `{ref}` to labels; buttons are the `{button}` role, cards `grid`/`grid-item-card` with `:link: page.md`, landing-page sub-lists the `{toc}` directive with `:context: children`; images are referenced as `assets/images/...` (root pages) or `../assets/images/...` (section pages); downloads as `assets/downloads/...`.
+- Site tone: scientific documentation. Each tutorial page's download menu has "Open in Colab" and "Download <notebook>.ipynb" entries for its original notebook (front matter written by `notebook_pages.py`).
+- "Edit this page" (the theme's edit button, from `project.github` in `myst.yml`): hand-written pages edit in this repo; pages mirrored from the code repo (`development/*`, `user-guide/*` except the index pages and `yaml-json-input.md`) edit their upstream file in `gjung-group/grabnes` (an `edit_url` front matter block that `sync_from_code_repo.py` writes in front of the upstream bytes); generated pages (`reference/units.md`, `reference/api/`, `user-guide/input-keys.md`) and the tutorial notebook pages have no edit button (`edit_url: null`).
 
 ## 5. Migration map (old → new)
 
 | Old source | New location | Notes |
 |---|---|---|
-| `index.rst` "Description" | `index.md` | rewrite, add feature cards (sphinx-design grid) |
+| `index.rst` "Description" | `index.md` | rewrite, add feature cards (grid) |
 | `index.rst` "Getting started"/"Installation" | `installation.md` | keep Colab + compile paths |
 | `index.rst` "Illustrations" (tBG, t20G, ARPES) | `benchmarks/index.md` (+ pages) | empty stubs (gap estimation, supermoire, impurities) → marked *coming soon*, do not invent content |
 | `tbModels.rst` + `GBNtwoLayers*.png` | `theory/models.md` | slides are image-only; write prose around them from notebook theory |
@@ -124,12 +124,12 @@ tools/gen_api_reference.py # regenerates reference/units.md + reference/api/ (Fo
 ## 6. Working rules
 
 1. **Never fabricate or modify existing information for any system.** All theory, parameters, formulas, flags, and code snippets must appear exactly as in the old docs/notebooks (reformatting to MyST is fine; changing values, formulas, or comments is not). If a source looks like a typo (e.g. the `i^2+i^2+ij` denominator in the α formula), keep the original verbatim and flag it in an admonition — never silently "fix" it. Empty stub sections stay marked "coming soon".
-2. Markdown (MyST) for all new pages; LaTeX math via `$...$`/`$$...$$`; cross-page links via `{doc}` roles or relative `.md` links; headings must keep implicit slugs stable once published.
+2. Markdown (MyST) for all new pages; LaTeX math via `$...$`/`$$...$$`; cross-page links via relative `.md` links or `{ref}`; headings must keep implicit slugs stable once published.
 3. Images: reference `assets/images/...` (root pages) or `../assets/images/...` (section pages), always with alt text. No base64 blobs in Markdown.
-4. Keep pages buildable: `uv run sphinx-build -b html -W --keep-going . _build` (from the repo root) must succeed with zero warnings before committing.
-5. Do not commit `_build/`, `public/`, `__pycache__`, `.ipynb_checkpoints`, `.DS_Store` (see `.gitignore`).
+4. Keep pages buildable: `uv run myst build --html --strict` (from the repo root) must succeed with zero warnings before committing.
+5. Do not commit `_build/`, `__pycache__`, `.ipynb_checkpoints`, `.DS_Store` (see `.gitignore`).
 6. The old tree under `grabnes/` stays read-only until migration is verified; delete it (and `grabnes.tar.gz`) only in a final, separate commit.
-7. Python tooling: declare deps in `pyproject.toml` (`sphinx`, `furo`, `myst-parser`, `nbsphinx`, `pypandoc-binary`, `ipython`, `sphinx-design`, `sphinx-copybutton`, `sphinx-notfound-page`, `sphinx-sitemap`, `ford`, `gitpython`); `uv sync` builds `.venv` from `uv.lock`, and CI installs the same way.
+7. Python tooling: declare deps in `pyproject.toml` (`mystmd`, `ford`, `gitpython`); `uv sync` builds `.venv` from `uv.lock`, and CI installs the same way (plus Node.js 24 via `actions/setup-node`).
 8. `reference/units.md` and `reference/api/**/*.md` are generated (Ford over upstream `main`, run on a comment-normalized temp copy, plus the Doxygen blocks (`@brief`, `@param`, `@par`, `@see`, ...) or, without one, the plain comment above each definition (MIO `INPUT`/`OUTPUT` headers give the parameter descriptions), and the `!! - \`Key\`:` input-key items of the sources, all quoted verbatim; calls/callers from Ford's `correlate()`): after upstream changes run `uv run python tools/sync_from_code_repo.py` and commit the result; never hand-edit these files.
 9. Commits: small, imperative-mood messages ("Add theory/models page…").
 
@@ -138,5 +138,5 @@ tools/gen_api_reference.py # regenerates reference/units.md + reference/api/ (Fo
 - [ ] Canonical URL of the Fortran code repo (for Installation/Reference links) — likely `github.com/gjung-group/grabnes`; confirm before linking.
 - [x] `README.md` mentioned `grabnes/examples/*` — resolved: the example files are mirrored from the code repo into `examples/` and `assets/downloads/examples/`.
 - [ ] Fill empty illustration stubs (G/hBN gap, supermoire, impurity states) — needs content from maintainers.
-- [x] Logo/branding: `assets/static/logo1.png` (wordmark banner, added by the maintainers) and `logo-icon.png` (square icon cropped from it, also the site favicon); referenced from `README.md` and set as `html_logo`/`html_favicon` in `conf.py`.
+- [x] Logo/branding: `assets/static/logo1.png` (wordmark banner, added by the maintainers) and `logo-icon.png` (square icon cropped from it, also the site favicon); referenced from `README.md` and set as `site.options.logo`/`favicon` in `myst.yml`.
 - [ ] Remove `grabnes/` and `grabnes.tar.gz` after final migration commit.

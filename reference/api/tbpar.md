@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-tbpar)=
 # `tbpar`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/tbpar.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/tbpar.f90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`cell <api-cell>`, {ref}`mio <api-mio>`
-:Used by: {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`
-:Public interface: 1 procedure, 14 variables
-:Input keys: 20 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/tbpar.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/tbpar.f90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`cell <api-cell>`, {ref}`mio <api-mio>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`
+- **Public interface:** 1 procedure, 14 variables
+- **Input keys:** 20 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -28,8 +30,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -91,10 +91,4 @@
   - `real(dp), dimension(4), save`
   - —
   - —
-```
-
-```{toctree}
-:hidden:
-
-tbpar/tbinit
 ```

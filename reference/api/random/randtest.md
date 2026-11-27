@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-random-randtest)=
 # `RandTest`
 
@@ -8,12 +12,11 @@
 subroutine RandTest(rng, n)
 ```
 
-:Module: {ref}`random <api-random>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/random.F90, line 74`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L74)
+- **Module:** {ref}`random <api-random>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/random.F90, line 74`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L74)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `rng` : `type(rand_t), intent(inout)`
 : —
@@ -21,7 +24,6 @@ subroutine RandTest(rng, n)
 `n` : `integer, intent(in)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`num2str <api-mio-interface-num2str>`, [RandNum](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L54) ({ref}`random <api-random>`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`)

@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-magf-haldphaseinit)=
 # `HaldPhaseInit`
 
@@ -8,17 +12,14 @@
 subroutine HaldPhaseInit()
 ```
 
-:Module: {ref}`magf <api-magf>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/magf.F90, line 148`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/magf.F90#L148)
+- **Module:** {ref}`magf <api-magf>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/magf.F90, line 148`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/magf.F90#L148)
 
-```{rubric} Input keys read (6)
-```
+## Input keys read (6)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -36,12 +37,10 @@ subroutine HaldPhaseInit()
   - Haldane.SpecifyRange: increment of the step index.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

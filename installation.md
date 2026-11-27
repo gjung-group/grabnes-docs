@@ -10,7 +10,7 @@ The requirements, build and test instructions on this page are quoted from the
 [README](https://github.com/gjung-group/grabnes/blob/main/README.md) and
 [`lanczosKuboCode/README.md`](https://github.com/gjung-group/grabnes/blob/main/lanczosKuboCode/README.md)
 of the code repository. GRABNES has no numbered release yet; see
-{doc}`status` for what is supported and {doc}`citing` for how to cite the
+[](status.md) for what is supported and [](citing.md) for how to cite the
 commit you used.
 ```
 
@@ -57,7 +57,7 @@ make -C /path/to/grabnes/lanczosKuboCode \
 ```
 
 Measured builds on a cluster with both compilers are described in
-{doc}`development/cluster-build-and-validation`. To remove the build:
+[](development/cluster-build-and-validation.md). To remove the build:
 
 ```sh
 make clean
@@ -77,7 +77,7 @@ in this version and the program stops when it is given more than one.
 A calculation is controlled by one input file of `keyword value` lines
 (`Gendata.in` in the examples).
 
-See {doc}`user-guide/input-file` for its format and {doc}`user-guide/input-keys`
+See [](user-guide/input-file.md) for its format and [](user-guide/input-keys.md)
 for every key.
 
 ## Quick start
@@ -89,7 +89,7 @@ python3 plot.py       # writes graphene_bands.png
 ```
 
 For a minimal calculation with reference output, see {ref}`example 01 <ex-01>`;
-all supported calculations are listed in {doc}`examples/index`.
+all supported calculations are listed in [](examples/index.md).
 
 ## Testing and reproducibility
 
@@ -109,7 +109,7 @@ compare the assembled Hamiltonian, entry by entry, with one constructed
 independently in Python.
 [`tests/regression/README.md`](https://github.com/gjung-group/grabnes/blob/main/tests/regression/README.md)
 describes every check; measured results for both compilers are in
-{doc}`development/cluster-build-and-validation`.
+[](development/cluster-build-and-validation.md).
 
 ## Running without installing: Google Colab
 
@@ -118,19 +118,15 @@ This notebook was set up for the Twistronics 2023 workshop. It reads shared
 Google Drive folders (Intel compilers, inputs) prepared for that workshop and
 writes its inputs with the key names used before October 2026, so it does not
 reflect the current code and its resources may no longer be accessible. For the
-current code, build it as described above and run the {doc}`examples/index`.
+current code, build it as described above and run the [](examples/index.md).
 ```
 
 A build of the code was made available on Google Colab for the workshop,
 where the code can be driven from a Python Jupyter notebook:
 
-```{button-link} https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing
-:color: primary
+{button}`Twistronics 2023 workshop notebook (Google Colab) <https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing>`
 
-Twistronics 2023 workshop notebook (Google Colab)
-```
-
-The same notebook is shown, cell by cell, in the {doc}`tutorials/index`. For
+The same notebook is shown, cell by cell, in the [](tutorials/index.md). For
 production work we recommend compiling the code on your own computational
 resources to leverage the OMP capabilities of the code.
 

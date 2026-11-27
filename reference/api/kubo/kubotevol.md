@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-kubo-kubotevol)=
 # `KuboTEvol`
 
@@ -8,12 +12,11 @@
 subroutine KuboTEvol(Psi, ZUPsi, Psin, Psinm1, XpnPsi, XpnPsim1, c, dT, nT, az, bz, H, H0, hopp, NList, NeighD, ac, bc, nEn, Emin, Emax, eps, nRecurs, nPol, nWr)
 ```
 
-:Module: {ref}`kubo <api-kubo>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/kubo.F90, line 321`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubo.F90#L321)
+- **Module:** {ref}`kubo <api-kubo>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/kubo.F90, line 321`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubo.F90#L321)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `Psi` : `complex(dp), dimension(inode1:), intent(inout)`
 : —
@@ -90,12 +93,10 @@ subroutine KuboTEvol(Psi, ZUPsi, Psin, Psinm1, XpnPsi, XpnPsim1, c, dT, nT, az, 
 `nWr` : `integer, intent(in)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`KuboEvol <api-kubosubs-kuboevol>`, {ref}`KuboFrac <api-kubosubs-kubofrac>`, {ref}`KuboRecursion <api-kubosubs-kuborecursion>`, {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`)
 
-```{rubric} Called by
-```
+## Called by
 
 [CalcKubo](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L123) ({ref}`calc <api-calc>`)

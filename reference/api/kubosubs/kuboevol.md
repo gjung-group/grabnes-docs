@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-kubosubs-kuboevol)=
 # `KuboEvol`
 
@@ -8,14 +12,13 @@
 subroutine KuboEvol(Psi, ZUPsi, Psin, Psinm1, XpnPsi, XpnPsim1, c, H0, hopp, NList, NeighD, ac, bc, nPol, prnt, dir)
 ```
 
-:Module: {ref}`kubosubs <api-kubosubs>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/kubosubs.F90, line 438`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L438)
+- **Module:** {ref}`kubosubs <api-kubosubs>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/kubosubs.F90, line 438`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L438)
 
 One time step of Psi and of the commutator ZUPsi = \[U(t), X\] Psi\_0 (Roche-Mayou): Psi \<- U(dT) Psi, ZUPsi \<- U(dT) ZUPsi + \[U(dT), X\] Psi. The optional dir (1 = x, 2 = y) selects the direction; without it the direction comes from Kubo.TimeEvolutionInYDirection, as before.
 
-```{rubric} Parameters
-```
+## Parameters
 
 `Psi` : `complex(dp), dimension(inode1:), intent(inout)`
 : —
@@ -65,13 +68,10 @@ One time step of Psi and of the commutator ZUPsi = \[U(t), X\] Psi\_0 (Roche-May
 `dir` : `integer, intent(in), optional`
 : —
 
-```{rubric} Input keys read (1)
-```
+## Input keys read (1)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -79,12 +79,10 @@ One time step of Psi and of the commutator ZUPsi = \[U(t), X\] Psi\_0 (Roche-May
   - Kubo time evolution: position operator along y instead of x.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`KuboChebyshevEvolve <api-kubosubs-kubochebyshevevolve>`, {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`KuboTEvol <api-kubo-kubotevol>`

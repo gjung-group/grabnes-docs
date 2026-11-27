@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/licensing-audit.md
+---
+
 # Licensing and third-party code audit
 
 Audit of the tracked files as of October 2026, and the license decision taken

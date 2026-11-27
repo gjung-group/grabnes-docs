@@ -2,16 +2,24 @@
 
 The original notebooks live unchanged in ``tutorials/notebooks/``. Every
 tutorial page is a notebook ``tutorials/<page>.ipynb`` holding a contiguous
-run of cells of one original notebook, copied byte for byte (source, outputs,
-metadata), so the site shows exactly what the notebooks contain.
+run of cells of one original notebook (source, outputs, metadata), so the site
+shows exactly what the notebooks contain. Two things are added for MyST-MD:
+
+* a first cell with the page's YAML front matter (title, the source notebook
+  and its cells as subtitle, Download / Open in Colab entries, no edit link);
+* render fixes in the Markdown cells that change no text or formula (FIXES):
+  the link to the driver library points to its copy in assets/downloads/, and
+  a display-math ``$$`` line gets the blank line before/after it that MyST-MD
+  needs to recognise the block (Jupyter does not).
+
+Every other byte of the copied cells is unchanged.
 
     uv run python tools/notebook_pages.py           # (re)write the pages
     uv run python tools/notebook_pages.py --check   # exit 1 if a page differs
 
 A page starts at the cell whose source is exactly ``start`` (``None``: the
 first cell) and runs up to the start of the next page cut from the same
-notebook, or to the end of the notebook. conf.py imports PAGES to give each
-page its title and its "Open in Colab" / "Download" toolbar.
+notebook, or to the end of the notebook.
 """
 
 from __future__ import annotations
@@ -94,11 +102,65 @@ def cell_ranges() -> dict[str, tuple[int, int]]:
     return ranges
 
 
+def fix_markdown(text: str) -> str:
+    """Render fixes for MyST-MD (see the module docstring)."""
+    # The notebook links to the driver library as a file next to it.
+    text = text.replace("](./PyToGrabnes.py)", "](../assets/downloads/PyToGrabnes.py)")
+    # A display-math block written directly under or above a text line.
+    lines = text.split("\n")
+    out: list[str] = []
+    inside = False
+    for i, line in enumerate(lines):
+        if line.strip() == "$$":
+            if not inside and out and out[-1].strip():
+                out.append("")
+            out.append(line)
+            if inside and i + 1 < len(lines) and lines[i + 1].strip():
+                out.append("")
+            inside = not inside
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
+def split_source(text: str) -> list[str]:
+    return text.splitlines(keepends=True)
+
+
+def frontmatter(page: str, rng: tuple[int, int], total: int) -> dict:
+    spec = PAGES[page]
+    stem = spec["source"]
+    cells = "all cells" if rng == (0, total) else f"cells {rng[0] + 1}\u2013{rng[1]}"
+    lines = ["---"]
+    if spec["title"]:
+        lines.append(f"title: {spec['title']}")
+    lines += [
+        f"subtitle: {stem}.ipynb \u00b7 {cells}",
+        "edit_url: null",
+        "downloads:",
+        f"  - file: notebooks/{stem}.ipynb",
+        f"    title: Download {stem}.ipynb",
+        f"  - url: {colab_url(stem)}",
+        "    title: Open in Colab",
+        "---",
+    ]
+    return {"cell_type": "markdown", "metadata": {"tags": ["frontmatter"]},
+            "source": split_source("\n".join(lines))}
+
+
 def page_notebook(page: str, rng: tuple[int, int]) -> dict:
     spec = PAGES[page]
     nb = load(NB_DIR / f"{spec['source']}.ipynb")
     out = {k: v for k, v in nb.items() if k != "cells"}
-    out["cells"] = nb["cells"][rng[0]:rng[1]]
+    cells = []
+    for cell in nb["cells"][rng[0]:rng[1]]:
+        if cell["cell_type"] == "markdown":
+            text = "".join(cell["source"])
+            fixed = fix_markdown(text)
+            if fixed != text:
+                cell = {**cell, "source": split_source(fixed)}
+        cells.append(cell)
+    out["cells"] = [frontmatter(page, rng, len(nb["cells"]))] + cells
     return out
 
 

@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/hamhopping-restructuring.md
+---
+
 # Restructuring of `HamHopping` and `HamOnSite`
 
 State and plan of the work on the branch `refactor/ham-structure`. The aim is

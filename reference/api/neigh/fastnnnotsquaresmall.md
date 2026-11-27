@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-neigh-fastnnnotsquaresmall)=
 # `fastNNnotsquareSmall`
 
@@ -8,12 +12,11 @@
 subroutine fastNNnotsquareSmall(natoms, x, y, z, aCC, cutoff2, cutoff2bis, A1, A2, maxnn)
 ```
 
-:Module: {ref}`neigh <api-neigh>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/neigh.F90, line 1477`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1477)
+- **Module:** {ref}`neigh <api-neigh>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/neigh.F90, line 1477`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1477)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `natoms` : `integer, intent(in)`
 : —
@@ -45,13 +48,10 @@ subroutine fastNNnotsquareSmall(natoms, x, y, z, aCC, cutoff2, cutoff2bis, A1, A
 `maxnn` : `integer, intent(in)`
 : —
 
-```{rubric} Input keys read (1)
-```
+## Input keys read (1)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -59,7 +59,6 @@ subroutine fastNNnotsquareSmall(natoms, x, y, z, aCC, cutoff2, cutoff2bis, A1, A
   - fastNNnotsquareSmall: keep only the first-neighbour image in the home cell when assigning image cells.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, [NeighCheckCount](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L42) ({ref}`neigh <api-neigh>`), [NeighCountsPrint](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L2708) ({ref}`neigh <api-neigh>`), {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`)

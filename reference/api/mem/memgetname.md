@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-mem-memgetname)=
 # `MemGetName`
 
@@ -8,14 +12,13 @@
 subroutine MemGetName(arrname, rname, name, routine)
 ```
 
-:Module: {ref}`mem <api-mem>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/MIO/mem_in.f90, line 269`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L269)
+- **Module:** {ref}`mem <api-mem>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/MIO/mem_in.f90, line 269`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L269)
 
 Get names for the variable and the routine
 
-```{rubric} Parameters
-```
+## Parameters
 
 `arrname` : `character(len=32), intent(out)`
 : Final name of the array

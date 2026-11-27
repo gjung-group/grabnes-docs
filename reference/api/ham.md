@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-ham)=
 # `ham`
 
@@ -5,20 +9,18 @@ Tight-binding Hamiltonian module for twisted bilayer graphene and related 2D mat
 
 Provides routines to initialize on-site terms and compute hopping integrals for tight-binding Hamiltonians, including moiré strain, Zeeman terms, and interlayer coupling models. Parallelization via OpenMP/MPI is supported.
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/ham.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L27)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`gauss <api-gauss>`, `ieee_arithmetic`, {ref}`interface <api-interface>`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, {ref}`parallel <api-parallel>`, {ref}`random <api-random>`, {ref}`tbpar <api-tbpar>`
-:Used by: {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`scf <api-scf>`
-:Public interface: 8 procedures, 32 variables
-:Input keys: 449 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/ham.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L27)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`gauss <api-gauss>`, `ieee_arithmetic`, {ref}`interface <api-interface>`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, {ref}`parallel <api-parallel>`, {ref}`random <api-random>`, {ref}`tbpar <api-tbpar>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`scf <api-scf>`
+- **Public interface:** 8 procedures, 32 variables
+- **Input keys:** 449 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -53,8 +55,6 @@ Provides routines to initialize on-site terms and compute hopping integrals for 
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -198,8 +198,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -217,8 +215,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -238,8 +234,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -257,8 +251,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -270,8 +262,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -283,8 +273,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -294,17 +282,4 @@ Procedures that are not part of the public interface but read input keys.
   - Here: refused with Structure.DisplacementsFromPositions (those displacements are already in the lab frame).
 * - `Stack.EncapsulatedThreeLayers`
   - Here: graphene atoms get a bottom and a top displacement.
-```
-
-```{toctree}
-:hidden:
-
-ham/haldaneenabledforlayer
-ham/hamhopping
-ham/haminit
-ham/haminputenergyev
-ham/hamonsite
-ham/hampeierlsperiodicgauge
-ham/socenabledforlayer
-ham/zeemanenabledforlayer
 ```

@@ -23,7 +23,7 @@ file is also downloadable below.
 ## Quick start
 
 First compile GRABNES so that the executable is available at
-`lanczosKuboCode/bin/grabnes` (see {doc}`../installation`). Then run:
+`lanczosKuboCode/bin/grabnes` (see [](../installation.md)). Then run:
 
 ```sh
 cd examples/01_graphene_bands
@@ -67,10 +67,6 @@ also contain reference data; the input files and scripts are mirrored under
 the download links of each example page.
 ```
 
-```{toctree}
-:maxdepth: 2
-
-getting-started
-moire
-arpes
-```
+:::{toc}
+:context: children
+:::

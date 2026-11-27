@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/user-guide/input-file.md
+---
+
 # The input file
 
 The solver is started as `grabnes Gendata.in > job.out`. The input file is plain

@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-constants)=
 # `constants`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/constants.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/constants.f90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`mio <api-mio>`
-:Used by: {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`cell <api-cell>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`kubo <api-kubo>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`
-:Public interface: 10 variables
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/constants.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/constants.f90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`mio <api-mio>`
+- **Used by:** {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`cell <api-cell>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`kubo <api-kubo>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`
+- **Public interface:** 10 variables
 
 ## Module variables
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration

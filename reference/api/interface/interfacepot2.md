@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-interface-interfacepot2)=
 # `InterfacePot2`
 
@@ -8,12 +12,11 @@
 subroutine InterfacePot2(H, Nneigh, NList, neighCell, neighD, Species, Nradii)
 ```
 
-:Module: {ref}`interface <api-interface>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/interface.F90, line 120`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/interface.F90#L120)
+- **Module:** {ref}`interface <api-interface>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/interface.F90, line 120`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/interface.F90#L120)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `H` : `real(dp), dimension(inode1:), intent(inout)`
 : —
@@ -36,7 +39,6 @@ subroutine InterfacePot2(H, Nneigh, NList, neighCell, neighD, Species, Nradii)
 `Nradii` : `real(dp), dimension(:,:), intent(in)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`)

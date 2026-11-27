@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-random)=
 # `random` (`random.F90`)
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/random.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`mio <api-mio>`, {ref}`name <api-name>`
-:Used by: {ref}`gauss <api-gauss>`, {ref}`ham <api-ham>`
-:Public interface: 2 procedures, 1 derived type
-:Input keys: 2 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/random.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`mio <api-mio>`, {ref}`name <api-name>`
+- **Used by:** {ref}`gauss <api-gauss>`, {ref}`ham <api-ham>`
+- **Public interface:** 2 procedures, 1 derived type
+- **Input keys:** 2 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -34,8 +36,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Component
   - Declaration
@@ -48,10 +48,3 @@
 ```
 
 Defined in [`lanczosKuboCode/Src/random.F90, line 21`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/random.F90#L21).
-
-```{toctree}
-:hidden:
-
-random/randseedfrominput
-random/randtest
-```

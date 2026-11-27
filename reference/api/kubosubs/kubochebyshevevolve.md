@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-kubosubs-kubochebyshevevolve)=
 # `KuboChebyshevEvolve`
 
@@ -8,14 +12,13 @@
 subroutine KuboChebyshevEvolve(Z, Psin, Psinm1, c, H0, hopp, NList, ac, bc, nPol)
 ```
 
-:Module: {ref}`kubosubs <api-kubosubs>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/kubosubs.F90, line 557`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L557)
+- **Module:** {ref}`kubosubs <api-kubosubs>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/kubosubs.F90, line 557`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L557)
 
 One Chebyshev time step of a single state: Z \<- U(dT) Z, with the coefficients c of KuboCn. Psin and Psinm1 are work vectors (overwritten).
 
-```{rubric} Parameters
-```
+## Parameters
 
 `Z` : `complex(dp), dimension(inode1:), intent(inout)`
 : —
@@ -47,12 +50,10 @@ One Chebyshev time step of a single state: Z \<- U(dT) Z, with the coefficients 
 `nPol` : `integer, intent(in)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_Debug <api-mio-interface-mio_debug>`
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`KuboEvol <api-kubosubs-kuboevol>`

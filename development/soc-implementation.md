@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/soc-implementation.md
+---
+
 # Spin-orbit coupling and TAPW implementation status
 
 > Development status, reviewed against the source on 2026-09-27. This page

@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/tapw-chern-optimization.md
+---
+
 # TAPW Chern Number Calculation Optimization Guide
 
 > **Development proposal.** Complexity estimates and projected speedups below

@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-grabnes_end-grabnesend)=
 # `GrabnesEnd`
 
@@ -8,16 +12,14 @@
 subroutine GrabnesEnd()
 ```
 
-:Module: {ref}`grabnes_end <api-grabnes_end>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/grabnes_end.f90, line 11`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/grabnes_end.f90#L11)
+- **Module:** {ref}`grabnes_end <api-grabnes_end>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/grabnes_end.f90, line 11`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/grabnes_end.f90#L11)
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_Finalize <api-mio-mio_finalize>`
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`grabnes <api-grabnes>` (program)

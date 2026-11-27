@@ -1,7 +1,7 @@
 # Writing the input in YAML or JSON
 
 The solver reads only the plain-text `Gendata.in` format described in
-{doc}`input-file`. The code repository also ships a converter,
+[](input-file.md). The code repository also ships a converter,
 [`tools/input/gendata.py`](https://github.com/gjung-group/grabnes/blob/main/tools/input/gendata.py),
 that turns a YAML or JSON description of a run into `Gendata.in` (`pack`) and
 an existing `Gendata.in` back into YAML or JSON (`unpack`). It validates every
@@ -41,7 +41,7 @@ python3 tools/input/gendata.py dump-schema schema.json
 
 Each `Section.Name` key becomes a key `name` inside a mapping `section`. Blocks
 (`&begin ... &end`) become a list of rows. This is the input of
-{doc}`example 01 <../examples/getting-started>` (graphene bands):
+[example 01](../examples/getting-started.md) (graphene bands):
 
 ```yaml
 run:
@@ -100,7 +100,7 @@ Rules of the layout:
 - **Full names are accepted too.** A top-level entry whose value is not a
   mapping is taken as a full key name, so `Moire.TwistAngle: 1.05` and the
   section-less former names (`MoireTwistAngle: 1.05`) work.
-- **Former names** (from before October 2026, see {doc}`input-file`) are
+- **Former names** (from before October 2026, see [](input-file.md)) are
   rewritten to the present name, with a warning.
 - **Values keep their YAML type** and are checked against the type the solver
   expects: `true`/`false` (or `yes`, `no`, `t`, `f`, `.true.`, `.false.` as
@@ -139,7 +139,7 @@ has no comments, so comments of the `.in` file are lost in that direction.
 
 ## What the conversion fixes for you
 
-The quirks of the `.in` format listed in {doc}`input-file` are handled when
+The quirks of the `.in` format listed in [](input-file.md) are handled when
 writing it:
 
 - `true`/`false` become `.true.`/`.false.`.
@@ -228,7 +228,7 @@ the same.
 Nothing in the converter is a hand-maintained list of keys. `gendata_schema.py`
 extracts every key and block from the calls to `MIO_InputParameter` and
 `MIO_InputBlock` in `lanczosKuboCode/Src`, the same extraction that generates
-{doc}`input-keys`. Each version of the code therefore validates against exactly
+[](input-keys.md). Each version of the code therefore validates against exactly
 the keys it reads. For every key the schema records:
 
 - its present name and section;

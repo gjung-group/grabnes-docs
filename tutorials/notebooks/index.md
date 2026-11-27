@@ -8,44 +8,42 @@ the Python driver
 [`PyToGrabnes.py`](../../assets/downloads/PyToGrabnes.py).
 
 ::::{grid} 1 1 2 2
-:gutter: 3
-:class-container: notebook-cards
 
-:::{grid-item-card} {octicon}`mortar-board` Twistronics 2023 workshop
-The full workshop tutorial, shown on the pages {doc}`../introduction`,
-{doc}`../graphene`, {doc}`../bilayer-graphite`, {doc}`../tbg` and
-{doc}`../graphene-on-hbn`.
+:::{grid-item-card} Twistronics 2023 workshop
+The full workshop tutorial, shown on the pages [](../introduction.ipynb),
+[](../graphene.ipynb), [](../bilayer-graphite.ipynb), [](../tbg.ipynb) and
+[](../graphene-on-hbn.ipynb).
 +++
 `Twistronics2023.ipynb` ·
 [Open in Colab](https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing) ·
-<a href="../../_downloads/notebooks/Twistronics2023.ipynb" download>Download</a>
+{download}`Download <Twistronics2023.ipynb>`
 :::
 
-:::{grid-item-card} {octicon}`file-code` Input files
+:::{grid-item-card} Input files
 Writing input files with the built-in structure methods and with `ReadXYZ`,
-shown on the page {doc}`../input-files`.
+shown on the page [](../input-files.ipynb).
 +++
 `grabnes2.ipynb` ·
 [Open in Colab](https://colab.research.google.com/github/gjung-group/grabnes-docs/blob/main/tutorials/notebooks/grabnes2.ipynb) ·
-<a href="../../_downloads/notebooks/grabnes2.ipynb" download>Download</a>
+{download}`Download <grabnes2.ipynb>`
 :::
 
-:::{grid-item-card} {octicon}`stack` Twisted bilayer graphene input files
+:::{grid-item-card} Twisted bilayer graphene input files
 Twisted bilayer graphene from the built-in methods and from an external
-structure file, shown on the page {doc}`../tbg-input`.
+structure file, shown on the page [](../tbg-input.ipynb).
 +++
 `grabnes3.ipynb` ·
 [Open in Colab](https://colab.research.google.com/github/gjung-group/grabnes-docs/blob/main/tutorials/notebooks/grabnes3.ipynb) ·
-<a href="../../_downloads/notebooks/grabnes3.ipynb" download>Download</a>
+{download}`Download <grabnes3.ipynb>`
 :::
 
-:::{grid-item-card} {octicon}`graph` Plotting results
+:::{grid-item-card} Plotting results
 Python recipes for plotting band structures and densities of states, shown on
-the page {doc}`../plotting`.
+the page [](../plotting.ipynb).
 +++
 `results.ipynb` ·
 [Open in Colab](https://colab.research.google.com/github/gjung-group/grabnes-docs/blob/main/tutorials/notebooks/results.ipynb) ·
-<a href="../../_downloads/notebooks/results.ipynb" download>Download</a>
+{download}`Download <results.ipynb>`
 :::
 
 ::::

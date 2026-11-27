@@ -65,7 +65,7 @@ quantity to compare with ARPES experiments: GRABNES simulations have been
 shown to be in good agreement with nano-ARPES data on twisted bilayer
 graphene, see the
 [Nature Physics publication](https://www.nature.com/articles/s41567-020-0974-x)
-and {doc}`../benchmarks/index`. The local density of states and the
+and [](../benchmarks/index.md). The local density of states and the
 probability density based on the wavefunction distribution are also
 available.
 

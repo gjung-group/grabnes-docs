@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/input-key-renaming-proposal.md
+---
+
 # `Section.Name` forms of the keys that had no section
 
 This table is the source of the renaming. It was applied on 2026-10-10 with

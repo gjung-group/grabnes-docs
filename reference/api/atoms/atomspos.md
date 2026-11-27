@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-atoms-atomspos)=
 # `AtomsPos`
 
@@ -8,17 +12,14 @@
 subroutine AtomsPos()
 ```
 
-:Module: {ref}`atoms <api-atoms>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/atoms.F90, line 69`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L69)
+- **Module:** {ref}`atoms <api-atoms>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/atoms.F90, line 69`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L69)
 
-```{rubric} Input keys read (118)
-```
+## Input keys read (118)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -260,12 +261,10 @@ subroutine AtomsPos()
   - Stack model flag (ham.F90). Here: layer index from Stack.FourLayersZ1..Z4.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 [AtomsCheckLayers](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1423) ({ref}`atoms <api-atoms>`), [AtomsConstruct](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1506) ({ref}`atoms <api-atoms>`), [AtomsConstructAsymm](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1603) ({ref}`atoms <api-atoms>`), [AtomsOrder](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1890) ({ref}`atoms <api-atoms>`), [AtomsReadLayerIndex](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1456) ({ref}`atoms <api-atoms>`), [AtomsRibbons](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1685) ({ref}`atoms <api-atoms>`), {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`AtomsSetFrac <api-atoms-atomssetfrac>`, [AtomsSetFracTemp](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1854) ({ref}`atoms <api-atoms>`), [AtomsShiftFrac](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/atoms.F90#L1490) ({ref}`atoms <api-atoms>`), {ref}`HybridGen <api-hybrid-hybridgen>`, {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_Section <api-sys-syssection>` (= `SysSection`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`grabnes <api-grabnes>` (program)

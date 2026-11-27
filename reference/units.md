@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-units)=
 # Fortran unit reference
 
@@ -23,28 +27,23 @@ Ford's call analysis, with the names renamed in `use` statements resolved.
 :::
 
 ::::{grid} 2 2 4 4
-:gutter: 2
 
-:::{grid-item-card} 49
-:text-align: center
+:::{card} 49
 
 program units
 :::
 
-:::{grid-item-card} 123
-:text-align: center
+:::{card} 123
 
 public procedures (55 with a description in the source)
 :::
 
-:::{grid-item-card} 16
-:text-align: center
+:::{card} 16
 
 generic interfaces
 :::
 
-:::{grid-item-card} 849
-:text-align: center
+:::{card} 849
 
 documented input-key reads
 :::
@@ -58,8 +57,6 @@ The `grabnes` program and the modules compiled into it (the object list `OBJS` o
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 22 12 32 17 17
 
 * - Unit
   - Kind
@@ -195,8 +192,6 @@ Memory, input and output library (`MIO/`, built as `libMIO.a`): input parsing, m
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 22 12 32 17 17
 
 * - Unit
   - Kind
@@ -302,8 +297,6 @@ Numerical routines (`math/`, built as `libmath.a`).
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 22 12 32 17 17
 
 * - Unit
   - Kind
@@ -329,8 +322,6 @@ Programs compiled and run by the makefiles of the libraries to generate Fortran 
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 22 12 32 17 17
 
 * - Unit
   - Kind
@@ -356,8 +347,6 @@ Files in `Src/` that are not in the object list of `Src/Makefile` and are theref
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 22 12 32 17 17
 
 * - Unit
   - Kind
@@ -385,58 +374,4 @@ Files in `Src/` that are not in the object list of `Src/Makefile` and are theref
 The cpp template fragments `MIO/mem_temp.f90` and `MIO/MPI/mpi_type.f90` are include
 files with `[_TYPE]` placeholders, expanded by the code generators above; they are
 not program units and are not listed.
-```
-
-```{toctree}
-:hidden:
-
-api/grabnes
-api/atoms
-api/calc
-api/cell
-api/constants
-api/diag
-api/gauss
-api/grabnes_end
-api/grabnes_start
-api/ham
-api/hybrid
-api/interface
-api/kubo
-api/kuboarrays
-api/kubosubs
-api/magf
-api/moireblshift
-api/name
-api/neigh
-api/parallel
-api/random
-api/scf
-api/tbpar
-api/version
-api/debug
-api/file
-api/format
-api/input
-api/io
-api/mem
-api/mio
-api/mpi
-api/mpi_inc
-api/mpikinds
-api/mpitime
-api/omp
-api/options
-api/parser
-api/precision
-api/string
-api/sys
-api/timer
-api/math
-api/qsort
-api/mem_gen
-api/type_gen
-api/test_csr
-api/random-random_old
-api/sparse_matrix_module
 ```

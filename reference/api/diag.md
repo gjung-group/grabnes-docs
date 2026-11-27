@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-diag)=
 # `diag`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/diag.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, `iso_fortran_env`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, `omp_lib`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
-:Used by: {ref}`calc <api-calc>`
-:Public interface: 16 procedures, 32 variables
-:Input keys: 63 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/diag.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/diag.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, `iso_fortran_env`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, `omp_lib`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
+- **Used by:** {ref}`calc <api-calc>`
+- **Public interface:** 16 procedures, 32 variables
+- **Input keys:** 63 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -73,8 +75,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -218,8 +218,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -233,8 +231,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -246,8 +242,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -267,8 +261,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -280,8 +272,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -293,8 +283,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -306,8 +294,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -331,8 +317,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -342,25 +326,4 @@ Procedures that are not part of the public interface but read input keys.
   - Diag.ChernCalculation: read but not used at present.
 * - `Diag.ChernEps`
   - Diag.ChernCalculation: eps in the denominator (E\_n - E\_m)^2 + eps of the Kubo sum \[units of g0^2\].
-```
-
-```{toctree}
-:hidden:
-
-diag/diag3dbands
-diag/diagbands
-diag/diagbandsaroundk
-diag/diagbandsg
-diag/diagbandsrashba
-diag/diagchern
-diag/diagdos
-diag/diaginit
-diag/diagpdos
-diag/diagspectralfunction
-diag/diagspectralfunctionkgrid
-diag/diagspectralfunctionkgridinequivalent
-diag/diagspectralfunctionkgridinequivalent_v2
-diag/diagspectralfunctionkgridinequivalentenergycut
-diag/diagspectralfunctionkgridinequivalentenergycut_v2
-diag/diagspectralfunctionkgridinequivalentenergycutnickdale
 ```

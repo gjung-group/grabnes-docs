@@ -4,7 +4,7 @@ GRABNES is a real-space tight-binding code. The models implemented in the
 package combine an accurate intralayer parametrization with a
 distance-dependent interlayer parametrization matched to DFT. This page
 summarizes the models; the corresponding input flags are documented in the
-{doc}`../user-guide/input-keys`.
+[](../user-guide/input-keys.md).
 
 ## F2G2: intralayer model from maximally localized Wannier functions
 
@@ -176,4 +176,4 @@ H_{xy}(\textbf{r}) = 2 C_{xy} \cos(\phi) (\textbf{z}) \times \nabla \Re e \left[
 $$
 
 The rigid-configuration parametrization used in the tutorials is applied with
-the `MoirePot*` flags listed in {doc}`../tutorials/graphene-on-hbn`.
+the `MoirePot*` flags listed in [](../tutorials/graphene-on-hbn.ipynb).

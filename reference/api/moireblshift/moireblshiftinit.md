@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-moireblshift-moireblshiftinit)=
 # `moireBLShiftInit`
 
@@ -8,17 +12,14 @@
 subroutine moireBLShiftInit()
 ```
 
-:Module: {ref}`moireBLShift <api-moireblshift>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/moireBLShift.F90, line 17`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/moireBLShift.F90#L17)
+- **Module:** {ref}`moireBLShift <api-moireblshift>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/moireBLShift.F90, line 17`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/moireBLShift.F90#L17)
 
-```{rubric} Input keys read (3)
-```
+## Input keys read (3)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -30,12 +31,10 @@ subroutine moireBLShiftInit()
   - Moire.BLShiftRange: number of steps of the shift sweep.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

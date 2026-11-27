@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-input)=
 # `input`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/input.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/input.F90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`debug <api-debug>`, {ref}`file <api-file>`, {ref}`io <api-io>`, {ref}`mem <api-mem>`, {ref}`mpi <api-mpi>`, `omp_lib`, {ref}`options <api-options>`, {ref}`parser <api-parser>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`, {ref}`timer <api-timer>`
-:Used by: {ref}`mio <api-mio>`
-:Public interface: 4 procedures, 4 generic interfaces
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/input.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/input.F90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`debug <api-debug>`, {ref}`file <api-file>`, {ref}`io <api-io>`, {ref}`mem <api-mem>`, {ref}`mpi <api-mpi>`, `omp_lib`, {ref}`options <api-options>`, {ref}`parser <api-parser>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`, {ref}`timer <api-timer>`
+- **Used by:** {ref}`mio <api-mio>`
+- **Public interface:** 4 procedures, 4 generic interfaces
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -39,8 +41,7 @@
 
 Get elements from a block
 
-```{rubric} Arguments (from the source comment)
-```
+**Arguments (from the source comment)**
 
 `character label`
 : Label of the block
@@ -60,8 +61,7 @@ Defined in [`lanczosKuboCode/Src/MIO/input.F90, line 72`](https://github.com/gju
 
 Finds a block
 
-```{rubric} Arguments (from the source comment)
-```
+**Arguments (from the source comment)**
 
 `character label`
 : Label of the block
@@ -78,8 +78,7 @@ Defined in [`lanczosKuboCode/Src/MIO/input.F90, line 68`](https://github.com/gju
 
 Returns the parameter with the specified label from input file
 
-```{rubric} Arguments (from the source comment)
-```
+**Arguments (from the source comment)**
 
 `character label`
 : Label of the parameter
@@ -106,12 +105,3 @@ Defined in [`lanczosKuboCode/Src/MIO/input.F90, line 58`](https://github.com/gju
 Specific procedures: `InputPar_i_variable`.
 
 Defined in [`lanczosKuboCode/Src/MIO/input.F90, line 64`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/input.F90#L64).
-
-```{toctree}
-:hidden:
-
-input/inputaddalias
-input/inputclose
-input/inputinit
-input/inputsearchlabel
-```

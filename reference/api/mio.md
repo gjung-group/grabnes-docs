@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-mio)=
 # `mio`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/mio.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mio.F90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`debug <api-debug>`, {ref}`file <api-file>`, {ref}`format <api-format>`, {ref}`input <api-input>`, {ref}`io <api-io>`, {ref}`mem <api-mem>`, {ref}`mpi <api-mpi>`, {ref}`omp <api-omp>`, {ref}`options <api-options>`, {ref}`parser <api-parser>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`, {ref}`timer <api-timer>`
-:Used by: {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`grabnes_end <api-grabnes_end>`, {ref}`grabnes_start <api-grabnes_start>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`kubo <api-kubo>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`neigh <api-neigh>`, {ref}`parallel <api-parallel>`, {ref}`random <api-random>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
-:Public interface: 2 procedures, 7 generic interfaces
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/mio.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mio.F90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`debug <api-debug>`, {ref}`file <api-file>`, {ref}`format <api-format>`, {ref}`input <api-input>`, {ref}`io <api-io>`, {ref}`mem <api-mem>`, {ref}`mpi <api-mpi>`, {ref}`omp <api-omp>`, {ref}`options <api-options>`, {ref}`parser <api-parser>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`, {ref}`timer <api-timer>`
+- **Used by:** {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`grabnes_end <api-grabnes_end>`, {ref}`grabnes_start <api-grabnes_start>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`kubo <api-kubo>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`neigh <api-neigh>`, {ref}`parallel <api-parallel>`, {ref}`random <api-random>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
+- **Public interface:** 2 procedures, 7 generic interfaces
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -76,10 +78,3 @@ Defined in [`lanczosKuboCode/Src/MIO/mio.F90, line 65`](https://github.com/gjung
 Specific procedures: `num2stri`, `num2strd`, `num2strz`, `num2strr`, `num2strc`.
 
 Defined in [`lanczosKuboCode/Src/MIO/mio.F90, line 60`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mio.F90#L60).
-
-```{toctree}
-:hidden:
-
-mio/mio_finalize
-mio/mio_initialize
-```

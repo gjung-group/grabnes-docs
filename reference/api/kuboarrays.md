@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-kuboarrays)=
 # `kuboarrays`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/kuboarrays.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kuboarrays.f90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`mio <api-mio>`
-:Used by: {ref}`calc <api-calc>`, {ref}`kubosubs <api-kubosubs>`
-:Public interface: 12 variables
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/kuboarrays.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kuboarrays.f90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`mio <api-mio>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`kubosubs <api-kubosubs>`
+- **Public interface:** 12 variables
 
 ## Module variables
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration

@@ -44,13 +44,13 @@ related heterostructures.
 
 ## Current state
 
-The site is a Sphinx documentation tree whose **source directory is the
-repository root**, built with MyST-Markdown, nbsphinx (notebooks), the Furo theme, sphinx-design,
-sphinx-copybutton, sphinx-notfound-page (404 page) and sphinx-sitemap, and deployed to GitHub Pages by a GitHub Actions workflow.
-The look is customized in `assets/static/grabnes.css` (Inter font, brand
-colours from the logo, landing-page hero, cards and tables, light and dark
-mode), `assets/static/grabnes.js` (line breaks for long identifiers in tables)
-and `_templates/sidebar/` (logo with subtitle, source-code and issue links).
+The site is a [MyST-MD](https://mystmd.org) (Jupyter Book 2) project whose
+**source directory is the repository root**: `myst.yml` holds the configuration
+and the table of contents, the pages are MyST Markdown and Jupyter notebooks
+(rendered natively with their saved outputs, not executed), and the look is
+MyST's `book-theme` as it ships (single-page navigation, hover previews of
+cross-references, search, light and dark mode). It is deployed to GitHub Pages
+by a GitHub Actions workflow.
 Content comes from two sources: the old (2022) Sphinx docs and notebooks
 (kept locally under the gitignored `grabnes/` tree as read-only migration
 input, to be removed once the migration is verified), and `main` of the
@@ -61,18 +61,17 @@ Sections:
 
 | Folder | Content |
 | --- | --- |
-| `conf.py` | Sphinx configuration (theme options, extensions, `{task}`/`{todo}` directives) |
+| `myst.yml` | MyST-MD configuration: project, table of contents (the API part is written by `gen_api_reference.py`), theme options |
 | `index.md`, `installation.md` | landing page; requirements, build, run and tests (quoted from the code repository README) and the 2023 Colab notebook |
 | `status.md`, `citing.md` | supported functionality and known limitations; citation, authors and license (quoted from the README and `CITATION.cff`) |
 | `theory/` | tight-binding models, moiré supercells, observables, TAPW procedure |
 | `examples/` | the supported examples of the code repository (01–11: getting started, moiré, ARPES) with figures and downloadable inputs |
-| `tutorials/` | the cells of the original Jupyter notebooks, shown unchanged with their saved outputs (not executed, rendered by nbsphinx): Twistronics 2023 workshop (introduction, graphene, bilayer/graphite, twisted bilayer, graphene on hBN) and the moiré-course notebooks (input files, tBG input files, plotting); `notebooks/` holds the original `.ipynb` files (Colab and download links) |
+| `tutorials/` | the cells of the original Jupyter notebooks, shown unchanged with their saved outputs (not executed, rendered by MyST-MD): Twistronics 2023 workshop (introduction, graphene, bilayer/graphite, twisted bilayer, graphene on hBN) and the moiré-course notebooks (input files, tBG input files, plotting); `notebooks/` holds the original `.ipynb` files (Colab and download links) |
 | `user-guide/` | input-file format, YAML/JSON input converter, input-key reference (generated upstream, with descriptions), stacking displacements, TAPW + SOC input |
 | `benchmarks/` | benchmark studies; empty illustration stubs are marked "coming soon" |
 | `development/` | code structure, functionality status, validation, coding conventions, `job.out` output style, known issues, SOC/TAPW notes, release readiness, licensing |
 | `reference/` | API reference entry page + generated Fortran unit reference (overview `units.md`, one page per unit in `api/`) |
-| `assets/` | images, downloadable inputs and scripts, logo, fonts, CSS and JS |
-| `_templates/` | Furo sidebar templates (brand, repository links) |
+| `assets/` | images, downloadable inputs and scripts, logo |
 | `tools/` | sync script for the code repository (`sync_from_code_repo.py`, state in `sync-state.json`) and the API-reference generator (`gen_api_reference.py`), and `notebook_pages.py`, which cuts the tutorial pages out of the original notebooks |
 | `.github/workflows/` | `docs.yml` (build and deploy) |
 
@@ -100,24 +99,27 @@ result and push to `main` to deploy it.
 ## Building locally
 
 ```bash
-uv sync                                        # creates .venv from pyproject/uv.lock
-uv run sphinx-build -b html . _build           # build into _build/
-python3 -m http.server 8000 -d _build          # preview at http://127.0.0.1:8000/
+uv sync                                        # creates .venv from pyproject/uv.lock (needs Node.js >= 22)
+uv run myst start                              # live preview at http://localhost:3000/
+uv run myst build --html                       # static site in _build/html/
 ```
 
 The tutorial pages `tutorials/*.ipynb` are copied from the original notebooks
-in `tutorials/notebooks/`; never edit them by hand. After changing a notebook
+in `tutorials/notebooks/`, with a generated front matter cell in front (title,
+source cells, Colab and download links) and whitespace-only render fixes
+(listed in the tool); never edit them by hand. After changing a notebook
 or the page split (`PAGES` in `tools/notebook_pages.py`), run
 `uv run python tools/notebook_pages.py`; CI runs it with `--check` and fails
 if a page differs from its notebook cells.
 
 The CI build treats warnings as errors; check with
-`uv run sphinx-build -b html -W --keep-going . _build` before committing.
+`uv run myst build --html --strict` before committing.
 
 ## Deployment
 
 The live site is at <https://gjung-group.github.io/grabnes-docs/>.
-`.github/workflows/docs.yml` builds the site to `public/` on every push to
+`.github/workflows/docs.yml` builds the site to `_build/html/` (with `BASE_URL=/grabnes-docs`) on every push to
 `main` (or when run by hand from the Actions tab) and deploys it to GitHub
 Pages (Settings → Pages → "GitHub Actions"). Pull requests are built too
-(with `-W`) but not deployed.
+(with `--strict`) but not deployed. Page URLs have no `.html` suffix
+(e.g. `reference/api/sys/syskill`).

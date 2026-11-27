@@ -7,19 +7,12 @@ works, how to write it in YAML or JSON with the converter of the code
 repository, the complete list of input keys, how stacking displacements of
 relaxed moiré structures are given, and the TAPW + spin-orbit input interface.
 
-```{toctree}
-:maxdepth: 2
-
-input-file
-yaml-json-input
-input-keys
-stacking-displacements
-tapw-soc-input
-```
-
+:::{toc}
+:context: children
+:::
 ```{seealso}
-{doc}`../tutorials/input-files` shows how the tutorials write their input
+[](../tutorials/input-files.ipynb) shows how the tutorials write their input
 files (with the pre-October-2026 key names, which still work);
-{doc}`../examples/index` gives complete runnable inputs for every supported
+[](../examples/index.md) gives complete runnable inputs for every supported
 calculation.
 ```

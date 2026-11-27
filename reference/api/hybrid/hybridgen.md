@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-hybrid-hybridgen)=
 # `HybridGen`
 
@@ -8,12 +12,11 @@
 subroutine HybridGen(nAt, Rat, Species, in1, in2)
 ```
 
-:Module: {ref}`hybrid <api-hybrid>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/hybrid.F90, line 13`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/hybrid.F90#L13)
+- **Module:** {ref}`hybrid <api-hybrid>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/hybrid.F90, line 13`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/hybrid.F90#L13)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `nAt` : `integer, intent(in)`
 : —
@@ -30,13 +33,10 @@ subroutine HybridGen(nAt, Rat, Species, in1, in2)
 `in2` : `integer, intent(in)`
 : —
 
-```{rubric} Input keys read (5)
-```
+## Input keys read (5)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -52,12 +52,10 @@ subroutine HybridGen(nAt, Rat, Species, in1, in2)
   - TypeOfSystem Hybrid (refused at present): place the islands at random sites.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`AtomsPos <api-atoms-atomspos>`

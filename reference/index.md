@@ -1,17 +1,11 @@
 (reference)=
 # API Reference
 
-```{toctree}
-:hidden:
-
-units
-```
-
 This page is the entry point for the API of the GRABNES Fortran code. The
 program is organized as one main program and the modules listed below, in the
 `lanczosKuboCode/Src/` folder of the
 [code repository](https://github.com/gjung-group/grabnes). The complete
-reference is generated directly from the sources: the {doc}`units` page
+reference is generated directly from the sources: the [](units.md) page
 groups the units by how they are built; each unit has its own page with its
 procedures, generic interfaces, derived types, module variables, and the units
 it uses and is used by; and each public procedure has its own page with its
@@ -20,9 +14,9 @@ descriptions, the procedures it calls and is called by, and a link to its
 definition in the source at the documented commit. Every procedure is also in
 the general index and the search.
 
-For what each module does, see {doc}`../development/index`; for the complete
+For what each module does, see [](../development/index.md); for the complete
 list of input keys with their types and defaults, see
-{doc}`../user-guide/input-keys`.
+[](../user-guide/input-keys.md).
 
 ## Program
 
@@ -60,7 +54,7 @@ list of input keys with their types and defaults, see
 
 The folder also holds the `math/` and `MIO/` support libraries — their units
 (`math`, `mio`, `mem`, `io`, `file`, `format`, `string`, `parser`, `debug`,
-`timer`, `omp`, `mpi`, …) are listed on the {doc}`units` page as well,
+`timer`, `omp`, `mpi`, …) are listed on the [](units.md) page as well,
 together with the template generators `mem_gen`, `type_gen`, and `test_csr`.
 The cpp template fragments `MIO/mem_temp.f90` and `MIO/MPI/mpi_type.f90` are
 include files with `[_TYPE]` placeholders and cannot be parsed standalone.

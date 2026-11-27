@@ -20,16 +20,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
       - uses: astral-sh/setup-uv@v10.3.3
         with:
           python-version: "3.12"
       - run: uv sync
-      # the tutorial pages must hold the original notebook cells unchanged
+      # the tutorial pages must hold the original notebook cells (plus the
+      # front matter cell and the documented render fixes)
       - run: uv run python tools/notebook_pages.py --check
-      - run: uv run sphinx-build -b html -W --keep-going . public
+      # MyST-MD static site; the site is served under /grabnes-docs/, and
+      # --strict fails the build on any warning
+      - run: uv run myst build --html --strict --ci
+        env:
+          BASE_URL: /grabnes-docs
       - uses: actions/upload-pages-artifact@v5
         with:
-          path: public
+          path: _build/html
 
   deploy:
     needs: build

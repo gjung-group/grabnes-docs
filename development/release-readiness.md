@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/release-readiness.md
+---
+
 # Release-readiness checklist
 
 > **Historical (October 2026).** This checklist describes the state before the

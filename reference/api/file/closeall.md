@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-file-closeall)=
 # `CloseAll`
 
@@ -8,13 +12,12 @@
 subroutine CloseAll()
 ```
 
-:Module: {ref}`file <api-file>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/MIO/file.F90, line 326`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L326)
+- **Module:** {ref}`file <api-file>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/MIO/file.F90, line 326`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L326)
 
 Close all files
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`MIO_Finalize <api-mio-mio_finalize>`

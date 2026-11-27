@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-mem-memcount)=
 # `MemCount`
 
@@ -8,14 +12,13 @@
 subroutine MemCount(sz, arrname, rname)
 ```
 
-:Module: {ref}`mem <api-mem>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/MIO/mem_in.f90, line 55`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L55)
+- **Module:** {ref}`mem <api-mem>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/MIO/mem_in.f90, line 55`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L55)
 
 Counts the memory in use
 
-```{rubric} Parameters
-```
+## Parameters
 
 `sz` : `integer(8), intent(in)`
 : Size in bytes of the array allocated (if sz>0) or deallocated (if sz\<0)

@@ -1,25 +1,8 @@
+---
+subtitle: Tight-binding electronic structure of layered 2D materials
+---
+
 # Welcome to the GRABNES documentation
-
-```{toctree}
-:hidden:
-:maxdepth: 2
-:caption: Contents
-
-installation
-status
-citing
-theory/index
-examples/index
-benchmarks/index
-tutorials/index
-user-guide/index
-development/index
-reference/index
-```
-
-```{container} hero-tagline
-Tight-binding electronic structure of layered 2D materials
-```
 
 **GRABNES** (**GRA**phene/**B**N **E**lectronic **S**tructure) is a Fortran
 tight-binding package for the electronic structure of layered two-dimensional
@@ -33,31 +16,9 @@ encapsulated bilayer graphene, and more, with full control over the twist
 angle and the sliding between layers. Commensurate cells are built
 automatically to account for periodic boundary conditions.
 
-::::{container} hero-actions
-
-:::{button-ref} installation
-:ref-type: doc
-:color: primary
-
-Get started
-:::
-
-:::{button-ref} examples/index
-:ref-type: doc
-:color: primary
-:outline:
-
-Browse the examples
-:::
-
-:::{button-link} https://github.com/gjung-group/grabnes
-:color: secondary
-:outline:
-
-{octicon}`mark-github` Source code
-:::
-
-::::
+{button}`Get started <installation.md>`
+{button}`Browse the examples <examples/index.md>`
+{button}`Source code <https://github.com/gjung-group/grabnes>`
 
 ## Explore the documentation
 
@@ -65,61 +26,51 @@ This documentation covers everything needed to run GRABNES, from installing
 the code to interpreting production results.
 
 :::::{grid} 1 2 2 4
-:gutter: 3
-:class-container: section-cards
 
-::::{grid-item-card} {octicon}`download;1.4em;sd-text-primary` Installation
-:link: installation
-:link-type: doc
+::::{grid-item-card} Installation
+:link: installation.md
 
 Compile the code, or run it in the browser via Colab.
 ::::
 
-::::{grid-item-card} {octicon}`book;1.4em;sd-text-primary` Theory
-:link: theory/index
-:link-type: doc
+::::{grid-item-card} Theory
+:link: theory/index.md
 
 The physics: tight-binding models, moiré supercells and observables.
 ::::
 
-::::{grid-item-card} {octicon}`beaker;1.4em;sd-text-primary` Examples
-:link: examples/index
-:link-type: doc
+::::{grid-item-card} Examples
+:link: examples/index.md
 
 The supported, reproducible example calculations.
 ::::
 
-::::{grid-item-card} {octicon}`mortar-board;1.4em;sd-text-primary` Tutorials
-:link: tutorials/index
-:link-type: doc
+::::{grid-item-card} Tutorials
+:link: tutorials/index.md
 
 The workflows, step by step.
 ::::
 
-::::{grid-item-card} {octicon}`gear;1.4em;sd-text-primary` User guide
-:link: user-guide/index
-:link-type: doc
+::::{grid-item-card} User guide
+:link: user-guide/index.md
 
 The input file and every input key.
 ::::
 
-::::{grid-item-card} {octicon}`graph;1.4em;sd-text-primary` Benchmarks
-:link: benchmarks/index
-:link-type: doc
+::::{grid-item-card} Benchmarks
+:link: benchmarks/index.md
 
 Published results.
 ::::
 
-::::{grid-item-card} {octicon}`tools;1.4em;sd-text-primary` Development guide
-:link: development/index
-:link-type: doc
+::::{grid-item-card} Development guide
+:link: development/index.md
 
 The state of the code.
 ::::
 
-::::{grid-item-card} {octicon}`code;1.4em;sd-text-primary` API reference
-:link: reference/index
-:link-type: doc
+::::{grid-item-card} API reference
+:link: reference/index.md
 
 The Fortran units.
 ::::
@@ -129,37 +80,32 @@ The Fortran units.
 ## What you can compute
 
 ::::{grid} 1 2 2 2
-:gutter: 3
 
-:::{grid-item-card} {octicon}`stack;1.2em;sd-text-primary` Structures
-:link: theory/moire-cells
-:link-type: doc
+:::{grid-item-card} Structures
+:link: theory/moire-cells.md
 
 Commensurate moiré supercells with controllable twist angle and interlayer
 sliding, for graphene, hBN and their combinations. LAMMPS interface for
 structural relaxation.
 :::
 
-:::{grid-item-card} {octicon}`pulse;1.2em;sd-text-primary` Band structures & DOS
-:link: theory/observables
-:link-type: doc
+:::{grid-item-card} Band structures & DOS
+:link: theory/observables.md
 
 Electronic band structures and density of states, using Lanczos recursion as
 well as exact diagonalization — from a few atoms up to tens of millions.
 :::
 
-:::{grid-item-card} {octicon}`eye;1.2em;sd-text-primary` Spectral functions
-:link: theory/observables
-:link-type: doc
+:::{grid-item-card} Spectral functions
+:link: theory/observables.md
 
 Unfolded spectral band structures for direct comparison with ARPES
 experiments, local density of states, and probability densities from the
 wavefunction distribution.
 :::
 
-:::{grid-item-card} {octicon}`zap;1.2em;sd-text-primary` Transport & magnetic field
-:link: theory/observables
-:link-type: doc
+:::{grid-item-card} Transport & magnetic field
+:link: theory/observables.md
 
 Kubo–Greenwood conductivity, Landau levels in a perpendicular magnetic field,
 and the effect of Anderson disorder on the DOS.
@@ -168,16 +114,16 @@ and the effect of Anderson disorder on the DOS.
 ::::
 
 ```{important}
-GRABNES has no numbered release yet. The {doc}`examples/index` are tested on
+GRABNES has no numbered release yet. The [](examples/index.md) are tested on
 every change and reproduce their reference data; other functionality is
-research code of varying maturity. See {doc}`status` for what is supported and
-{doc}`citing` for how to cite the code.
+research code of varying maturity. See [](status.md) for what is supported and
+[](citing.md) for how to cite the code.
 ```
 
 ## Tight-binding models
 
 Several of the tight-binding models used in this code have been developed by
-researchers associated with this code. The {doc}`theory/models` page presents
+researchers associated with this code. The [](theory/models.md) page presents
 the general approach behind the so-called *hybrid* models, which leverage the
 precision of accurate F2G2 models for the intralayer interactions and
 reparametrized two-center (TC) models matched as closely as possible to DFT
@@ -192,20 +138,15 @@ have compiled a stable version of the code on Google Colab where you can
 interact with it using a Jupyter Notebook with Python as the language of
 choice. For heavier use of the capabilities of the code, including its OMP
 parallelization capabilities, we recommend compiling the code yourself on your
-cluster — see {doc}`installation`.
+cluster — see [](installation.md).
 
-```{button-link} https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing
-:color: primary
-:align: center
-
-Open the interactive tutorial in Google Colab
-```
+{button}`Open the interactive tutorial in Google Colab <https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing>`
 
 ```{note}
 The Colab notebook was set up for the Twistronics 2023 workshop and uses the
 key names from before October 2026; its shared resources may no longer be
-accessible. To run the current code, build it ({doc}`installation`) and start
-with the {doc}`examples/index`.
+accessible. To run the current code, build it ([](installation.md)) and start
+with the [](examples/index.md).
 ```
 
 ## Illustrations
@@ -245,7 +186,7 @@ Comparison of experimental ARPES data with simulated band-unfolded data using
 GRABNES. Figure published in
 [Nature Physics](https://www.nature.com/articles/s41567-020-0974-x).
 
-More results are collected in the {doc}`benchmarks/index`.
+More results are collected in the [](benchmarks/index.md).
 
 ## Getting in touch
 

@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/functionality-status.md
+---
+
 # Functionality status
 
 This page classifies what the public GRABNES solver does by the evidence that

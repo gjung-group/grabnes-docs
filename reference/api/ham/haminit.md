@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-ham-haminit)=
 # `HamInit`
 
@@ -8,28 +12,24 @@
 subroutine HamInit()
 ```
 
-:Module: {ref}`ham <api-ham>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/ham.F90, line 242`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L242)
+- **Module:** {ref}`ham <api-ham>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/ham.F90, line 242`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L242)
 
 Initialize Hamiltonian parameters and neighbor lists.
 
 Reads input parameters (strain, Zeeman terms, models), prepares neighbor lists and internal arrays, and sets module state. On-site terms are computed in HamOnSite; hopping is assembled elsewhere.
 
-```{rubric} Side effects
-```
+**Side effects**
 
 - Initializes module-level variables
 - Builds neighbor lists
 - Configures strain and magnetic field parameters
 
-```{rubric} Input keys read (46)
-```
+## Input keys read (46)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -127,17 +127,14 @@ Reads input parameters (strain, Zeeman terms, models), prepares neighbor lists a
   - Output.PrintBubble (refused): height of the Gaussian bump \[Angstrom\].
 ```
 
-```{rubric} See also
-```
+## See also
 
 {ref}`HamOnSite <api-ham-hamonsite>`
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`AtomsSetFrac <api-atoms-atomssetfrac>`, {ref}`fastNN <api-neigh-fastnn>`, {ref}`fastNNnotsquare <api-neigh-fastnnnotsquare>`, {ref}`fastNNnotsquareBulk <api-neigh-fastnnnotsquarebulk>`, {ref}`fastNNnotsquareBulkSmall <api-neigh-fastnnnotsquarebulksmall>`, {ref}`fastNNnotsquareNotRectangle <api-neigh-fastnnnotsquarenotrectangle>`, {ref}`GaussHeight <api-gauss-gaussheight>`, [HamDisplacementsFromPositions](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/ham.F90#L13132) ({ref}`ham <api-ham>`), {ref}`HamOnSite <api-ham-hamonsite>`, {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_InputParameterVariable <api-input-interface-inputparametervariable>` (= `InputParameterVariable`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`NeighList <api-neigh-neighlist>`, {ref}`NeighShellCutoff2 <api-neigh-neighshellcutoff2>`, {ref}`NeighShellWarn2 <api-neigh-neighshellwarn2>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Section <api-sys-syssection>` (= `SysSection`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`), {ref}`MIO_Warning <api-sys-syswarning>` (= `SysWarning`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

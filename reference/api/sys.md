@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-sys)=
 # `sys`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/sys.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/sys.F90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`mpi <api-mpi>`
-:Used by: {ref}`file <api-file>`, {ref}`input <api-input>`, {ref}`mem <api-mem>`, {ref}`mio <api-mio>`, {ref}`parser <api-parser>`, {ref}`timer <api-timer>`
-:Public interface: 9 procedures, 1 generic interface
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/sys.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/sys.F90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`mpi <api-mpi>`
+- **Used by:** {ref}`file <api-file>`, {ref}`input <api-input>`, {ref}`mem <api-mem>`, {ref}`mio <api-mio>`, {ref}`parser <api-parser>`, {ref}`timer <api-timer>`
+- **Public interface:** 9 procedures, 1 generic interface
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -55,17 +57,3 @@
 Specific procedures: `SysPrint_mod`, `SysPrint__`.
 
 Defined in [`lanczosKuboCode/Src/MIO/sys.F90, line 49`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/sys.F90#L49).
-
-```{toctree}
-:hidden:
-
-sys/sysdebugging
-sys/syskill
-sys/syskillflush
-sys/sysprintdebug
-sys/sysprinterrors
-sys/syssection
-sys/syssetdebug
-sys/syssubsection
-sys/syswarning
-```

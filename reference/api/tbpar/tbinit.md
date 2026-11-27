@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-tbpar-tbinit)=
 # `TBInit`
 
@@ -8,17 +12,14 @@
 subroutine TBInit()
 ```
 
-:Module: {ref}`tbpar <api-tbpar>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/tbpar.f90, line 20`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/tbpar.f90#L20)
+- **Module:** {ref}`tbpar <api-tbpar>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/tbpar.f90, line 20`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/tbpar.f90#L20)
 
-```{rubric} Input keys read (20)
-```
+## Input keys read (20)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -64,12 +65,10 @@ subroutine TBInit()
   - Hubbard U of nitrogen \[eV\] (two-spin runs with Hubbard.EnableSCF).
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputBlock <api-input-interface-inputblock>` (= `InputBlock`), {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_InputSearchLabel <api-input-inputsearchlabel>` (= `InputSearchLabel`), {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_Section <api-sys-syssection>` (= `SysSection`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/output-style.md
+---
+
 # Output style of `job.out`
 
 Everything the solver writes to standard output follows these rules. A new

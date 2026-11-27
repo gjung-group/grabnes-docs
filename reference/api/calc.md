@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-calc)=
 # `calc`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/calc.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`kubo <api-kubo>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
-:Used by: {ref}`grabnes <api-grabnes>`
-:Public interface: 1 procedure
-:Input keys: 93 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/calc.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`diag <api-diag>`, {ref}`ham <api-ham>`, {ref}`kubo <api-kubo>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`kubosubs <api-kubosubs>`, {ref}`magf <api-magf>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
+- **Used by:** {ref}`grabnes <api-grabnes>`
+- **Public interface:** 1 procedure
+- **Input keys:** 93 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -32,8 +34,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -123,8 +123,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -142,8 +140,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -233,10 +229,4 @@ Procedures that are not part of the public interface but read input keys.
   - Bands.Path points are taken relative to graphene K = (2/3,1/3) of the graphene reciprocal lattice.
 * - `Hubbard.EnableSCF`
   - Self-consistent Hubbard term in two-spin runs. The module is unfinished: a two-spin diagonalisation is refused unless this is .false. (the default is .true.).
-```
-
-```{toctree}
-:hidden:
-
-calc/calcselect
 ```

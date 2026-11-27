@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-neigh-fastnnnotsquare)=
 # `fastNNnotsquare`
 
@@ -8,12 +12,11 @@
 subroutine fastNNnotsquare(natoms, x, y, z, cutoff2, cutoff2bis, A1, A2)
 ```
 
-:Module: {ref}`neigh <api-neigh>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/neigh.F90, line 1433`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1433)
+- **Module:** {ref}`neigh <api-neigh>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/neigh.F90, line 1433`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1433)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `natoms` : `integer, intent(in)`
 : —
@@ -39,13 +42,10 @@ subroutine fastNNnotsquare(natoms, x, y, z, cutoff2, cutoff2bis, A1, A2)
 `A2` : `real(dp), dimension(3), intent(in)`
 : —
 
-```{rubric} Input keys read (2)
-```
+## Input keys read (2)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -55,12 +55,10 @@ subroutine fastNNnotsquare(natoms, x, y, z, cutoff2, cutoff2bis, A1, A2)
   - Also pair atoms two layers apart (4.5 \< \|dz\| \< 7.5 Angstrom) in the neighbour search, for the models with next-layer hoppings.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, [NeighFinishSearch](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L319) ({ref}`neigh <api-neigh>`), [NeighReadDataFiles](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L446) ({ref}`neigh <api-neigh>`), [NeighSearchLayered](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L117) ({ref}`neigh <api-neigh>`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`HamInit <api-ham-haminit>`

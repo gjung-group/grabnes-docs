@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/pre-announcement-changelog.md
+---
+
 # GRABNES pre-announcement collaboration log
 
 This document records repository changes made with Codex assistance while the

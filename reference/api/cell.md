@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-cell)=
 # `cell`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/cell.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/cell.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`constants <api-constants>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`
-:Used by: {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`grabnes <api-grabnes>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`magf <api-magf>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
-:Public interface: 1 procedure, 8 variables
-:Input keys: 14 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/cell.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/cell.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`constants <api-constants>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`
+- **Used by:** {ref}`atoms <api-atoms>`, {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`grabnes <api-grabnes>`, {ref}`ham <api-ham>`, {ref}`hybrid <api-hybrid>`, {ref}`interface <api-interface>`, {ref}`magf <api-magf>`, {ref}`moireBLShift <api-moireblshift>`, {ref}`neigh <api-neigh>`, {ref}`scf <api-scf>`, {ref}`tbpar <api-tbpar>`
+- **Public interface:** 1 procedure, 8 variables
+- **Input keys:** 14 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -28,8 +30,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -67,10 +67,4 @@
   - `real(dp), save`
   - —
   - —
-```
-
-```{toctree}
-:hidden:
-
-cell/cellget
 ```

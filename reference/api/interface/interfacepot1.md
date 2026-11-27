@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-interface-interfacepot1)=
 # `InterfacePot1`
 
@@ -8,17 +12,14 @@
 subroutine InterfacePot1()
 ```
 
-:Module: {ref}`interface <api-interface>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/interface.F90, line 25`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/interface.F90#L25)
+- **Module:** {ref}`interface <api-interface>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/interface.F90, line 25`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/interface.F90#L25)
 
-```{rubric} Input keys read (13)
-```
+## Input keys read (13)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -50,7 +51,6 @@ subroutine InterfacePot1()
   - Interface.EdgeHopping: damping (InterfacePot1, not called at present).
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_Subsection <api-sys-syssubsection>` (= `SysSubsection`)

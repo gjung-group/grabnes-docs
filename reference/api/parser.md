@@ -1,12 +1,16 @@
+---
+edit_url: null
+---
+
 (api-parser)=
 # `parser`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/parser.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/parser.f90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`
-:Used by: {ref}`input <api-input>`, {ref}`mio <api-mio>`
-:Public interface: 2 generic interfaces
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/parser.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/parser.f90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`precision <api-precision>`, {ref}`string <api-string>`, {ref}`sys <api-sys>`
+- **Used by:** {ref}`input <api-input>`, {ref}`mio <api-mio>`
+- **Public interface:** 2 generic interfaces
 
 ## Generic interfaces
 
@@ -15,8 +19,7 @@
 
 Check if some value within a string is correct for its type
 
-```{rubric} Arguments (from the source comment)
-```
+**Arguments (from the source comment)**
 
 `character string`
 : String where to look for
@@ -39,8 +42,7 @@ Defined in [`lanczosKuboCode/Src/MIO/parser.f90, line 22`](https://github.com/gj
 
 Find a value in a string. The expression is of the form: 'name = value'
 
-```{rubric} Arguments (from the source comment)
-```
+**Arguments (from the source comment)**
 
 `character name`
 : Name of the value to find

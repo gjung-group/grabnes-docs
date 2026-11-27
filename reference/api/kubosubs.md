@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-kubosubs)=
 # `kubosubs`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/kubosubs.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`atoms <api-atoms>`, {ref}`constants <api-constants>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`
-:Used by: {ref}`calc <api-calc>`, {ref}`kubo <api-kubo>`
-:Public interface: 7 procedures
-:Input keys: 1 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/kubosubs.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`atoms <api-atoms>`, {ref}`constants <api-constants>`, {ref}`kuboarrays <api-kuboarrays>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`name <api-name>`, {ref}`neigh <api-neigh>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`kubo <api-kubo>`
+- **Public interface:** 7 procedures
+- **Input keys:** 1 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -40,16 +42,4 @@
 * - {ref}`KuboRecursion <api-kubosubs-kuborecursion>`
   - subroutine
   - Lanczos recursion from the normalised state Psi.
-```
-
-```{toctree}
-:hidden:
-
-kubosubs/kubochebyshevevolve
-kubosubs/kubocn
-kubosubs/kuboevol
-kubosubs/kubofermi
-kubosubs/kubofrac
-kubosubs/kubointerval
-kubosubs/kuborecursion
 ```

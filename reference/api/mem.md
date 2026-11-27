@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-mem)=
 # `mem`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/mem_in.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`format <api-format>`, {ref}`precision <api-precision>`, {ref}`sys <api-sys>`
-:Used by: {ref}`input <api-input>`, {ref}`mio <api-mio>`, {ref}`timer <api-timer>`
-:Public interface: 3 procedures, 7 variables
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/mem_in.f90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/mem_in.f90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`format <api-format>`, {ref}`precision <api-precision>`, {ref}`sys <api-sys>`
+- **Used by:** {ref}`input <api-input>`, {ref}`mio <api-mio>`, {ref}`timer <api-timer>`
+- **Public interface:** 3 procedures, 7 variables
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -33,8 +35,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -68,12 +68,4 @@
   - `integer, parameter`
   - `[ZSZ]`
   - —
-```
-
-```{toctree}
-:hidden:
-
-mem/memcount
-mem/memgetname
-mem/memprint
 ```

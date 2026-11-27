@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-moireblshift-moireblshiftvalue)=
 # `moireBLShiftValue`
 
@@ -8,23 +12,19 @@
 subroutine moireBLShiftValue(mS)
 ```
 
-:Module: {ref}`moireBLShift <api-moireblshift>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/moireBLShift.F90, line 55`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/moireBLShift.F90#L55)
+- **Module:** {ref}`moireBLShift <api-moireblshift>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/moireBLShift.F90, line 55`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/moireBLShift.F90#L55)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `mS` : `integer, intent(in)`
 : —
 
-```{rubric} Input keys read (12)
-```
+## Input keys read (12)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -54,12 +54,10 @@ subroutine moireBLShiftValue(mS)
   - Moire.BLShiftRange: last y shift of the top layer.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_Section <api-sys-syssection>` (= `SysSection`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`CalcSelect <api-calc-calcselect>`

@@ -6,8 +6,8 @@ repository.
 
 ```{important}
 GRABNES is under active development. There is no numbered release yet, so
-please cite the commit you used (see {doc}`citing`). The examples in
-{doc}`examples/index` are tested on every change and reproduce their reference
+please cite the commit you used (see [](citing.md)). The examples in
+[](examples/index.md) are tested on every change and reproduce their reference
 data; other functionality is research code of varying maturity (see
 [What is supported](#what-is-supported)).
 ```
@@ -38,7 +38,7 @@ your own validation):
   spin-orbit terms, Berry curvature and Chern numbers, spectral functions,
   sparse diagonalization.
 
-{doc}`development/functionality-status` states for each capability what
+[](development/functionality-status.md) states for each capability what
 evidence exists.
 
 (what-is-supported)=
@@ -51,7 +51,7 @@ evidence exists.
 | Research / experimental | Present in the source without sufficient validation for general use | Everything else, including transport, spin-orbit, Berry curvature, atomistic graphene/hBN, and the models of the examples used with other inputs |
 
 "The nine examples above" are examples 01 to 09 of the README; they are
-described, with examples 10 and 11, in {doc}`examples/index`.
+described, with examples 10 and 11, in [](examples/index.md).
 
 ## Known limitations
 
@@ -62,9 +62,9 @@ described, with examples 10 and 11, in {doc}`examples/index`.
   (`Moire.OffDiag`) gives a hopping table that is not exactly Hermitian; the
   solver reports the size of the asymmetry. `Moire.OffDiagMidpoint .true.`
   evaluates the term at the bond midpoint and makes it Hermitian. See the
-  {doc}`validation document <development/cluster-build-and-validation>`.
+  [validation document](development/cluster-build-and-validation.md).
 - Many input keys exist only for research workflows. Nearly all have a one-line
-  description in {doc}`user-guide/input-keys`, but only the keys of the
+  description in [](user-guide/input-keys.md), but only the keys of the
   examples are tested; the example inputs and READMEs are the reference for
   the supported ones.
 

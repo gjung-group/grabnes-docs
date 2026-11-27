@@ -1,19 +1,21 @@
+---
+edit_url: null
+---
+
 (api-file)=
 # `file`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/MIO/file.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L13)
-:Group: {ref}`MIO library <api-group-mio>`
-:Uses: {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`mpi <api-mpi>`, {ref}`sys <api-sys>`
-:Used by: {ref}`debug <api-debug>`, {ref}`input <api-input>`, {ref}`mio <api-mio>`
-:Public interface: 1 procedure, 1 derived type
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/MIO/file.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L13)
+- **Group:** {ref}`MIO library <api-group-mio>`
+- **Uses:** {ref}`format <api-format>`, {ref}`io <api-io>`, {ref}`mpi <api-mpi>`, {ref}`sys <api-sys>`
+- **Used by:** {ref}`debug <api-debug>`, {ref}`input <api-input>`, {ref}`mio <api-mio>`
+- **Public interface:** 1 procedure, 1 derived type
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -30,8 +32,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Component
   - Declaration
@@ -124,9 +124,3 @@
 ```
 
 Defined in [`lanczosKuboCode/Src/MIO/file.F90, line 23`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L23).
-
-```{toctree}
-:hidden:
-
-file/closeall
-```

@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/known-issues/berry-curvature.md
+---
+
 # Berry Curvature Calculation Problem Summary
 
 > **Unresolved research issue.** This note records a specific TAPW debugging

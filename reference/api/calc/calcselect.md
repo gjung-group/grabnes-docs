@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-calc-calcselect)=
 # `CalcSelect`
 
@@ -8,17 +12,14 @@
 subroutine CalcSelect()
 ```
 
-:Module: {ref}`calc <api-calc>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/calc.F90, line 13`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L13)
+- **Module:** {ref}`calc <api-calc>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/calc.F90, line 13`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L13)
 
-```{rubric} Input keys read (6)
-```
+## Input keys read (6)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -36,12 +37,10 @@ subroutine CalcSelect()
   - Alternative Peierls gauge of HamHopMagneticField (ham.F90); read here but not used in this routine.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, [CalcDiag](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L678) ({ref}`calc <api-calc>`), [CalcKubo](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L123) ({ref}`calc <api-calc>`), [CalcTunn](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L595) ({ref}`calc <api-calc>`), {ref}`HaldPhaseInit <api-magf-haldphaseinit>`, {ref}`HaldPhaseValue <api-magf-haldphasevalue>`, {ref}`HamHopping <api-ham-hamhopping>`, {ref}`HamInit <api-ham-haminit>`, {ref}`HamOnSite <api-ham-hamonsite>`, {ref}`HamPeierlsPeriodicGauge <api-ham-hampeierlsperiodicgauge>`, {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MagfInit <api-magf-magfinit>`, {ref}`MagfValue <api-magf-magfvalue>`, {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`moireBLShiftInit <api-moireblshift-moireblshiftinit>`, {ref}`moireBLShiftValue <api-moireblshift-moireblshiftvalue>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`TBInit <api-tbpar-tbinit>`
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`grabnes <api-grabnes>` (program)

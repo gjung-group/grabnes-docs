@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-neigh-neighlist)=
 # `NeighList`
 
@@ -8,17 +12,14 @@
 subroutine NeighList()
 ```
 
-:Module: {ref}`neigh <api-neigh>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/neigh.F90, line 524`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L524)
+- **Module:** {ref}`neigh <api-neigh>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/neigh.F90, line 524`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L524)
 
-```{rubric} Input keys read (9)
-```
+## Input keys read (9)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -42,12 +43,10 @@ subroutine NeighList()
   - Print the neighbour list (atom, neighbour, slot, image cell) in the output; atoms without 3 entries are marked.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`AtomsSetCart <api-atoms-atomssetcart>`, {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`MPIBarrier <api-mpi-mpibarrier>`, [NeighCountsPrint](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L2708) ({ref}`neigh <api-neigh>`), [NeighIndxCell](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1321) ({ref}`neigh <api-neigh>`), {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Warning <api-sys-syswarning>` (= `SysWarning`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`HamInit <api-ham-haminit>`

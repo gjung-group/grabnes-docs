@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-cell-cellget)=
 # `CellGet`
 
@@ -8,17 +12,14 @@
 subroutine CellGet()
 ```
 
-:Module: {ref}`cell <api-cell>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/cell.F90, line 16`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/cell.F90#L16)
+- **Module:** {ref}`cell <api-cell>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/cell.F90, line 16`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/cell.F90#L16)
 
-```{rubric} Input keys read (14)
-```
+## Input keys read (14)
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -52,12 +53,10 @@ subroutine CellGet()
   - TypeOfSystem ReadXYZ: structure file. Its first three lines are the lattice vectors \[Angstrom\], the atoms follow.
 ```
 
-```{rubric} Calls
-```
+## Calls
 
 {ref}`MIO_InputParameter <api-input-interface-inputparameter>` (= `InputParameter`), {ref}`MIO_InputSearchLabel <api-input-inputsearchlabel>` (= `InputSearchLabel`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`num2str <api-mio-interface-num2str>`, {ref}`MIO_StringComp <api-string-interface-stringcomp>` (= `StringComp`), {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), {ref}`MIO_Print <api-sys-interface-sysprint>` (= `SysPrint`), {ref}`MIO_PrintDebug <api-sys-sysprintdebug>` (= `SysPrintDebug`), {ref}`MIO_Section <api-sys-syssection>` (= `SysSection`)
 
-```{rubric} Called by
-```
+## Called by
 
 {ref}`grabnes <api-grabnes>` (program)

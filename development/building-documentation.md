@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/building-documentation.md
+---
+
 # Building the GRABNES documentation
 
 GRABNES combines Doxygen's Fortran parser with Sphinx and Breathe. Doxygen

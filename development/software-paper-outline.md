@@ -1,3 +1,7 @@
+---
+edit_url: https://github.com/gjung-group/grabnes/edit/main/docs/development/software-paper-outline.md
+---
+
 # Outline for a software paper on GRABNES
 
 Working outline for a possible article in *Computer Physics Communications*

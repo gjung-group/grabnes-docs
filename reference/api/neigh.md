@@ -1,20 +1,22 @@
+---
+edit_url: null
+---
+
 (api-neigh)=
 # `neigh`
 
-:Kind: Module
-:Source: [`lanczosKuboCode/Src/neigh.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1)
-:Group: {ref}`Solver <api-group-solver>`
-:Uses: {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`parallel <api-parallel>`, {ref}`tbpar <api-tbpar>`
-:Used by: {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, {ref}`kubosubs <api-kubosubs>`, {ref}`scf <api-scf>`
-:Public interface: 9 procedures, 18 variables
-:Input keys: 16 reads
+- **Kind:** Module
+- **Source:** [`lanczosKuboCode/Src/neigh.F90`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/neigh.F90#L1)
+- **Group:** {ref}`Solver <api-group-solver>`
+- **Uses:** {ref}`atoms <api-atoms>`, {ref}`cell <api-cell>`, {ref}`constants <api-constants>`, {ref}`math <api-math>`, {ref}`mio <api-mio>`, {ref}`parallel <api-parallel>`, {ref}`tbpar <api-tbpar>`
+- **Used by:** {ref}`calc <api-calc>`, {ref}`diag <api-diag>`, {ref}`gauss <api-gauss>`, {ref}`ham <api-ham>`, {ref}`interface <api-interface>`, {ref}`kubosubs <api-kubosubs>`, {ref}`scf <api-scf>`
+- **Public interface:** 9 procedures, 18 variables
+- **Input keys:** 16 reads
 
 ## Procedures
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 14 52
 
 * - Procedure
   - Kind
@@ -52,8 +54,6 @@
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 18 30 18 34
 
 * - Name
   - Declaration
@@ -141,8 +141,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -154,8 +152,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -167,8 +163,6 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
@@ -180,25 +174,9 @@ Procedures that are not part of the public interface but read input keys.
 
 ```{list-table}
 :header-rows: 1
-:class: api-table
-:widths: 34 66
 
 * - Key
   - Description
 * - `Neigh.Distance`
   - NeighListOld: first-neighbour distance \[Angstrom\]; pairs within 1.1 times it are neighbours.
-```
-
-```{toctree}
-:hidden:
-
-neigh/fastnn
-neigh/fastnnnotsquare
-neigh/fastnnnotsquarebulk
-neigh/fastnnnotsquarebulksmall
-neigh/fastnnnotsquarenotrectangle
-neigh/fastnnnotsquaresmall
-neigh/neighlist
-neigh/neighshellcutoff2
-neigh/neighshellwarn2
 ```

@@ -1,3 +1,7 @@
+---
+edit_url: null
+---
+
 (api-kubosubs-kubocn)=
 # `KuboCn`
 
@@ -8,12 +12,11 @@
 subroutine KuboCn(dT, ac, bc, nPol, c)
 ```
 
-:Module: {ref}`kubosubs <api-kubosubs>`
-:Kind: Subroutine
-:Source: [`lanczosKuboCode/Src/kubosubs.F90, line 352`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L352)
+- **Module:** {ref}`kubosubs <api-kubosubs>`
+- **Kind:** Subroutine
+- **Source:** [`lanczosKuboCode/Src/kubosubs.F90, line 352`](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L352)
 
-```{rubric} Parameters
-```
+## Parameters
 
 `dT` : `real(dp), intent(in)`
 : —
@@ -30,12 +33,10 @@ subroutine KuboCn(dT, ac, bc, nPol, c)
 `c` : `complex(dp), dimension(nPol), intent(out)`
 : —
 
-```{rubric} Calls
-```
+## Calls
 
 [GetUnit](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/MIO/file.F90#L606) ({ref}`file <api-file>`), {ref}`MIO_Debug <api-mio-interface-mio_debug>`, {ref}`MIO_TimerCount <api-mio-interface-mio_timercount>`, {ref}`MIO_TimerStop <api-mio-interface-mio_timerstop>`, {ref}`MPIBarrier <api-mpi-mpibarrier>`, {ref}`MIO_Kill <api-sys-syskill>` (= `SysKill`), [TQL2](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/kubosubs.F90#L725) ({ref}`kubosubs <api-kubosubs>`)
 
-```{rubric} Called by
-```
+## Called by
 
 [CalcKubo](https://github.com/gjung-group/grabnes/blob/1e390c6ead7c835389ae89a599cb1f39e3fc691e/lanczosKuboCode/Src/calc.F90#L123) ({ref}`calc <api-calc>`)
