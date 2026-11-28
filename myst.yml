@@ -292,7 +292,7 @@ site:
   # the row of links in the top bar
   nav:
     - title: Overview
-      url: /index
+      url: /.
     - title: Guide
       url: /guide
     - title: Citing GRABNES
