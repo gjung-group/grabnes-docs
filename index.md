@@ -1,8 +1,9 @@
 ---
+short_title: Overview
 subtitle: Tight-binding electronic structure of layered 2D materials
 ---
 
-# Welcome to the GRABNES documentation
+# Welcome to GRABNES
 
 **GRABNES** (**GRA**phene/**B**N **E**lectronic **S**tructure) is a Fortran
 tight-binding package for the electronic structure of layered two-dimensional
@@ -17,65 +18,9 @@ angle and the sliding between layers. Commensurate cells are built
 automatically to account for periodic boundary conditions.
 
 {button}`Get started <installation.md>`
+{button}`Read the guide <guide.md>`
 {button}`Browse the examples <examples/index.md>`
 {button}`Source code <https://github.com/gjung-group/grabnes>`
-
-## Explore the documentation
-
-This documentation covers everything needed to run GRABNES, from installing
-the code to interpreting production results.
-
-:::::{grid} 1 2 2 4
-
-::::{grid-item-card} Installation
-:link: installation.md
-
-Compile the code, or run it in the browser via Colab.
-::::
-
-::::{grid-item-card} Theory
-:link: theory/index.md
-
-The physics: tight-binding models, moiré supercells and observables.
-::::
-
-::::{grid-item-card} Examples
-:link: examples/index.md
-
-The supported, reproducible example calculations.
-::::
-
-::::{grid-item-card} Tutorials
-:link: tutorials/index.md
-
-The workflows, step by step.
-::::
-
-::::{grid-item-card} User guide
-:link: user-guide/index.md
-
-The input file and every input key.
-::::
-
-::::{grid-item-card} Benchmarks
-:link: benchmarks/index.md
-
-Published results.
-::::
-
-::::{grid-item-card} Development guide
-:link: development/index.md
-
-The state of the code.
-::::
-
-::::{grid-item-card} API reference
-:link: reference/index.md
-
-The Fortran units.
-::::
-
-:::::
 
 ## What you can compute
 
@@ -128,26 +73,6 @@ the general approach behind the so-called *hybrid* models, which leverage the
 precision of accurate F2G2 models for the intralayer interactions and
 reparametrized two-center (TC) models matched as closely as possible to DFT
 for the interlayer interactions.
-
-## Getting started
-
-GRABNES is a Fortran code. This can be daunting when you have never used this
-language, so to give you the opportunity to get a first taste of the GRABNES
-code without worrying about compilation issues and compiler questions, we
-have compiled a stable version of the code on Google Colab where you can
-interact with it using a Jupyter Notebook with Python as the language of
-choice. For heavier use of the capabilities of the code, including its OMP
-parallelization capabilities, we recommend compiling the code yourself on your
-cluster — see [](installation.md).
-
-{button}`Open the interactive tutorial in Google Colab <https://colab.research.google.com/drive/12_ofrjJi4pr6U9j-ER1WocYJkqxEffs-?usp=sharing>`
-
-```{note}
-The Colab notebook was set up for the Twistronics 2023 workshop and uses the
-key names from before October 2026; its shared resources may no longer be
-accessible. To run the current code, build it ([](installation.md)) and start
-with the [](examples/index.md).
-```
 
 ## Illustrations
 
