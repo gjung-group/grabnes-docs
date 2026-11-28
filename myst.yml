@@ -297,6 +297,8 @@ site:
       url: /guide
     - title: Citing GRABNES
       url: /citing
+    - title: GitHub
+      url: https://github.com/gjung-group/grabnes
   options:
     logo: assets/static/logo1.png
     favicon: assets/static/logo-icon.png
